@@ -1,0 +1,397 @@
+nama_umkm,kategori_umkm,ranking,nama_event,kategori_event,similarity_score
+gorillaz,Otomotif,1,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.38
+gorillaz,Otomotif,2,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.3637
+gorillaz,Otomotif,3,the 4th malaysia vending machines business equipment expo,Marketing,0.3347
+ijm (istana jaya makmur),Otomotif,1,certified international osha professional (ciop),Kesehatan & Kebugaran,0.4151
+ijm (istana jaya makmur),Otomotif,2,certified international parenting specialist (cips),Anak & Keluarga,0.4137
+ijm (istana jaya makmur),Otomotif,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.3939
+oke otoparts,Otomotif,1,put your business on autopilot with ai workflows,Bisnis,0.6023
+oke otoparts,Otomotif,2,automate your business: no-code ai workshop for small teams,Bisnis,0.5498
+oke otoparts,Otomotif,3,construction and engineering ai integration field lab,Kesehatan & Kebugaran,0.4011
+autoclean waterless,Otomotif,1,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.4348
+autoclean waterless,Otomotif,2,automate your business: no-code ai workshop for small teams,Bisnis,0.3975
+autoclean waterless,Otomotif,3,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.3806
+tav mobil,Otomotif,1,ai marketing on a shoestring: do more with less,Bisnis,0.4037
+tav mobil,Otomotif,2,pelatihan dan sertifikasi: pemasaran ekspor digital,Bisnis,0.4011
+tav mobil,Otomotif,3,pelatihan dan sertifikasi: digital marketing berbasis kecerdasan buatan (artificial intelligence),Bisnis,0.3877
+mobilmint,Otomotif,1,nongkrong di warung kopi,Film & Sinema,0.3729
+mobilmint,Otomotif,2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.3396
+mobilmint,Otomotif,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.3285
+zerone autocare,Otomotif,1,"prompting to production: documented, evaluated ai workflows",Marketing,0.4039
+zerone autocare,Otomotif,2,pelatihan sertifikasi nasional bnsp-ri skema okupasi sales marketing manager,Bisnis,0.3935
+zerone autocare,Otomotif,3,ai marketing on a shoestring: do more with less,Bisnis,0.3915
+topcoat,Otomotif,1,"prompting to production: documented, evaluated ai workflows",Marketing,0.4433
+topcoat,Otomotif,2,pelatihan sertifikasi nasional bnsp-ri skema okupasi sales marketing manager,Bisnis,0.4182
+topcoat,Otomotif,3,ai marketing on a shoestring: do more with less,Bisnis,0.4179
+proban,Otomotif,1,"prompting to production: documented, evaluated ai workflows",Marketing,0.5764
+proban,Otomotif,2,ai marketing on a shoestring: do more with less,Bisnis,0.5398
+proban,Otomotif,3,pelatihan sertifikasi nasional bnsp-ri skema okupasi sales marketing manager,Bisnis,0.5238
+hydrophobic lab,Otomotif,1,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.5233
+hydrophobic lab,Otomotif,2,copilot lab: microsoft 365 workflow integration,Bisnis,0.4348
+hydrophobic lab,Otomotif,3,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.4219
+dfsk & seres,Otomotif,1,certified business development manager (cbdm),Bisnis,0.4817
+dfsk & seres,Otomotif,2,certified strategic business analyst (csba),Bisnis,0.4628
+dfsk & seres,Otomotif,3,certified business process management professional (cbpmp),Bisnis,0.454
+shop & drive,Otomotif,1,the 4th malaysia vending machines business equipment expo,Marketing,0.4048
+shop & drive,Otomotif,2,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.3987
+shop & drive,Otomotif,3,certified strategic business analyst (csba),Bisnis,0.358
+cucian motor sepuluh ribu (cmsr),Otomotif,1,put your business on autopilot with ai workflows,Bisnis,0.4433
+cucian motor sepuluh ribu (cmsr),Otomotif,2,automate your business: no-code ai workshop for small teams,Bisnis,0.408
+cucian motor sepuluh ribu (cmsr),Otomotif,3,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.3285
+xto car care,Otomotif,1,"perplexity lab: research, sources and evidence checking",Bisnis,0.3171
+xto car care,Otomotif,2,construction and engineering ai integration field lab,Kesehatan & Kebugaran,0.3138
+xto car care,Otomotif,3,certified international parenting specialist (cips),Anak & Keluarga,0.3068
+fortunaclean,Bisnis Jasa,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.4036
+fortunaclean,Bisnis Jasa,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.3973
+fortunaclean,Bisnis Jasa,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.3912
+lion parcel,Bisnis Jasa,1,ai marketing on a shoestring: do more with less,Bisnis,0.4908
+lion parcel,Bisnis Jasa,2,certified business development manager (cbdm),Bisnis,0.4391
+lion parcel,Bisnis Jasa,3,pelatihan microsoft business intelligence,Bisnis,0.4335
+maxim transportasi online,Bisnis Jasa,1,qualified business coach (qbc),Bisnis,0.5119
+maxim transportasi online,Bisnis Jasa,2,certified business development manager (cbdm),Bisnis,0.4913
+maxim transportasi online,Bisnis Jasa,3,certified strategic business analyst (csba),Bisnis,0.4903
+rpx outlet,Bisnis Jasa,1,certified international supply chain professional (ciscp),Anak & Keluarga,0.4767
+rpx outlet,Bisnis Jasa,2,certified international professional negotiator (cipn),Anak & Keluarga,0.4151
+rpx outlet,Bisnis Jasa,3,certified business process management professional (cbpmp),Bisnis,0.4051
+probangundesign,"Furniture, Konstruksi, Properti",1,24/7 ai service desk: your business never sleeps,Bisnis,0.4331
+probangundesign,"Furniture, Konstruksi, Properti",2,"prompting to production: documented, evaluated ai workflows",Marketing,0.4312
+probangundesign,"Furniture, Konstruksi, Properti",3,construction and engineering ai integration field lab,Kesehatan & Kebugaran,0.4289
+keding,"Furniture, Konstruksi, Properti",1,certified chartered portfolio manager (cpm),Investasi & Saham,0.4936
+keding,"Furniture, Konstruksi, Properti",2,ai marketing on a shoestring: do more with less,Bisnis,0.4717
+keding,"Furniture, Konstruksi, Properti",3,pelatihan dan sertifikasi: secretary,Bisnis,0.4689
+eastons indonesia,"Furniture, Konstruksi, Properti",1,festival musik nusantara,Musik,0.5905
+eastons indonesia,"Furniture, Konstruksi, Properti",2,trip dieng bali jogja,Wisata & Liburan,0.5465
+eastons indonesia,"Furniture, Konstruksi, Properti",3,pelatihan dan sertifikasi digital marketing,Marketing,0.5382
+panda art studio,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: penerapan bahasa mandarin di tempat kerja,Bisnis,0.5129
+panda art studio,"Pendidikan, Kursus, Pelatihan",2,chatgpt lab: everyday productivity and writing,Bisnis,0.4645
+panda art studio,"Pendidikan, Kursus, Pelatihan",3,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.4638
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",1,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.5418
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.5333
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",3,group primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.5113
+eye level,"Pendidikan, Kursus, Pelatihan",1,pelatihan microsoft business intelligence,Bisnis,0.4454
+eye level,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.4335
+eye level,"Pendidikan, Kursus, Pelatihan",3,pelatihan uji kompetensi bnsp perpajakan,Investasi & Saham,0.4057
+mogami drawing,"Pendidikan, Kursus, Pelatihan",1,contoh starion 2026,Olahraga,0.5264
+mogami drawing,"Pendidikan, Kursus, Pelatihan",2,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.4781
+mogami drawing,"Pendidikan, Kursus, Pelatihan",3,pemutaran film pilihan karya garin nugroho: bulan tertusuk ilalang (1995),Film & Sinema,0.4742
+aha right brain,"Pendidikan, Kursus, Pelatihan",1,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.4258
+aha right brain,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.4236
+aha right brain,"Pendidikan, Kursus, Pelatihan",3,group primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.3965
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",1,holiday program,Anak & Keluarga,0.4474
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.3887
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",3,pelatihan microsoft business intelligence,Bisnis,0.3763
+quipper school premium,"Pendidikan, Kursus, Pelatihan",1,"smartclass brevet a, b, dan c",Karir & Pengembangan Diri,0.4292
+quipper school premium,"Pendidikan, Kursus, Pelatihan",2,"psc smart class brevet pajak a, b c",Investasi & Saham,0.4029
+quipper school premium,"Pendidikan, Kursus, Pelatihan",3,"pelatihan brevet pajak a, b dan c psc smartclass",Investasi & Saham,0.3851
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",1,certified international parenting specialist (cips),Anak & Keluarga,0.585
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",2,human resources and ai,Anak & Keluarga,0.5748
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",3,chatgpt lab: everyday productivity and writing,Bisnis,0.5703
+stella maris,"Pendidikan, Kursus, Pelatihan",1,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.5918
+stella maris,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.5325
+stella maris,"Pendidikan, Kursus, Pelatihan",3,certified international parenting specialist (cips),Anak & Keluarga,0.4815
+nec,"Pendidikan, Kursus, Pelatihan",1,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.5024
+nec,"Pendidikan, Kursus, Pelatihan",2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.4892
+nec,"Pendidikan, Kursus, Pelatihan",3,pelatihan uji kompetensi bnsp perpajakan,Investasi & Saham,0.4885
+robota robotics school,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: digital marketing berbasis kecerdasan buatan (artificial intelligence),Bisnis,0.5174
+robota robotics school,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.4798
+robota robotics school,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: personal assistant,Bisnis,0.4793
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",1,"sempurnakan ramadhan, bahagiakan hati dengan sedekah mushaf al-qur an",Anak & Keluarga,0.4237
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.3917
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",3,accounting course,Bisnis,0.3884
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",1,open campus usni x indozone 2026,Pendidikan & Beasiswa,0.4676
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.4181
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",3,pelatihan sertifikasi nasional bnsp-ri certified risk associate (cra),Bisnis,0.3862
+bimba gembira,"Pendidikan, Kursus, Pelatihan",1,chatgpt lab: everyday productivity and writing,Bisnis,0.5748
+bimba gembira,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.5607
+bimba gembira,"Pendidikan, Kursus, Pelatihan",3,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.5561
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",1,"smartclass brevet a, b, dan c",Karir & Pengembangan Diri,0.5147
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",2,psc e-learning brevet pajak a b,Investasi & Saham,0.4842
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",3,"pelatihan brevet pajak a, b dan c psc smartclass",Investasi & Saham,0.4725
+bintang baca,"Pendidikan, Kursus, Pelatihan",1,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.5812
+bintang baca,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.5271
+bintang baca,"Pendidikan, Kursus, Pelatihan",3,"smartclass brevet a, b, dan c",Karir & Pengembangan Diri,0.5003
+eden everyday english,"Pendidikan, Kursus, Pelatihan",1,chatgpt lab: everyday productivity and writing,Bisnis,0.4399
+eden everyday english,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.4273
+eden everyday english,"Pendidikan, Kursus, Pelatihan",3,trip dieng bali jogja,Wisata & Liburan,0.421
+atv adventure indonesia,Hiburan & Hobi,1,wisata kampoeng koena,Wisata & Liburan,0.5264
+atv adventure indonesia,Hiburan & Hobi,2,trip dieng bali jogja,Wisata & Liburan,0.5228
+atv adventure indonesia,Hiburan & Hobi,3,festival musik nusantara,Musik,0.5054
+al arashy tour & travel,Penginapan & Agen Travel,1,"sempurnakan ramadhan, bahagiakan hati dengan sedekah mushaf al-qur an",Anak & Keluarga,0.5669
+al arashy tour & travel,Penginapan & Agen Travel,2,trip dieng bali jogja,Wisata & Liburan,0.5616
+al arashy tour & travel,Penginapan & Agen Travel,3,"berbagi al-qur'an untuk santri, penghafal qur'an dan yang membutuhkan",Pendidikan & Beasiswa,0.5078
+merah travelnusa,Penginapan & Agen Travel,1,wisata kampoeng koena,Wisata & Liburan,0.4732
+merah travelnusa,Penginapan & Agen Travel,2,roadtointeraksifestival vol. 2: rumahsakit,Musik,0.424
+merah travelnusa,Penginapan & Agen Travel,3,trip dieng bali jogja,Wisata & Liburan,0.3779
+multilink indonesia,Komputer & Teknologi,1,certified international serology professional (cisp),Kesehatan & Kebugaran,0.5226
+multilink indonesia,Komputer & Teknologi,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.5103
+multilink indonesia,Komputer & Teknologi,3,certified strategic business analyst (csba),Bisnis,0.5009
+es duren sultan,Makanan & Minuman,1,nongkrong di warung kopi,Film & Sinema,0.4496
+es duren sultan,Makanan & Minuman,2,"sempurnakan ramadhan, bahagiakan hati dengan sedekah mushaf al-qur an",Anak & Keluarga,0.4373
+es duren sultan,Makanan & Minuman,3,kabinet bayangin 2,Standup Comedy,0.4191
+teh talua malimpah mak datuak,Makanan & Minuman,1,trip dieng bali jogja,Wisata & Liburan,0.5994
+teh talua malimpah mak datuak,Makanan & Minuman,2,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.5548
+teh talua malimpah mak datuak,Makanan & Minuman,3,lost in garut,Wisata & Liburan,0.5547
+wisco,Makanan & Minuman,1,online baking class salt bread chef rozma suhardi,Bisnis,0.4024
+wisco,Makanan & Minuman,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.3928
+wisco,Makanan & Minuman,3,nongkrong di warung kopi,Film & Sinema,0.3582
+bola obi raos,Makanan & Minuman,1,contoh starion 2026,Olahraga,0.3271
+bola obi raos,Makanan & Minuman,2,ogfc at jakarta,Olahraga,0.3226
+bola obi raos,Makanan & Minuman,3,demo ekskul,Musik,0.3111
+bebek terminal,Makanan & Minuman,1,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.3767
+bebek terminal,Makanan & Minuman,2,nongkrong di warung kopi,Film & Sinema,0.3693
+bebek terminal,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.3679
+gokuah,Makanan & Minuman,1,nongkrong di warung kopi,Film & Sinema,0.4286
+gokuah,Makanan & Minuman,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.4036
+gokuah,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.3973
+mie ayam cabe uleg rawamangun,Makanan & Minuman,1,trip dieng bali jogja,Wisata & Liburan,0.4798
+mie ayam cabe uleg rawamangun,Makanan & Minuman,2,konser penghormatan karya b. andoeska,Seni & Budaya,0.4683
+mie ayam cabe uleg rawamangun,Makanan & Minuman,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.4528
+bakso batok bang toyib,Makanan & Minuman,1,konser penghormatan karya b. andoeska,Seni & Budaya,0.3905
+bakso batok bang toyib,Makanan & Minuman,2,escape to wonosobo,Wisata & Liburan,0.376
+bakso batok bang toyib,Makanan & Minuman,3,lost in garut,Wisata & Liburan,0.3469
+gerobak cokelat,Makanan & Minuman,1,ai health check: is ai actually helping your business?,Bisnis,0.4445
+gerobak cokelat,Makanan & Minuman,2,nongkrong di warung kopi,Film & Sinema,0.4338
+gerobak cokelat,Makanan & Minuman,3,ai marketing on a shoestring: do more with less,Bisnis,0.4223
+sam deni homemade,Makanan & Minuman,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.3172
+sam deni homemade,Makanan & Minuman,2,nongkrong di warung kopi,Film & Sinema,0.3147
+sam deni homemade,Makanan & Minuman,3,konser penghormatan karya b. andoeska,Seni & Budaya,0.3124
+ngemiloh,Makanan & Minuman,1,konser penghormatan karya b. andoeska,Seni & Budaya,0.4625
+ngemiloh,Makanan & Minuman,2,a night with michelle purnomo,Musik,0.3882
+ngemiloh,Makanan & Minuman,3,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.3783
+teh candu,Makanan & Minuman,1,nongkrong di warung kopi,Film & Sinema,0.3869
+teh candu,Makanan & Minuman,2,live streaming wlt day - bandung,Bisnis,0.3432
+teh candu,Makanan & Minuman,3,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.3323
+gilacoklatz,Makanan & Minuman,1,nongkrong di warung kopi,Film & Sinema,0.4612
+gilacoklatz,Makanan & Minuman,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.3533
+gilacoklatz,Makanan & Minuman,3,baywalk comedy cup 2 - grand final show,Standup Comedy,0.3391
+gaga gelato,Makanan & Minuman,1,nongkrong di warung kopi,Film & Sinema,0.361
+gaga gelato,Makanan & Minuman,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.333
+gaga gelato,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.3308
+rice boyz,Makanan & Minuman,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.4773
+rice boyz,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.4339
+rice boyz,Makanan & Minuman,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.4265
+sorgtime,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.3381
+sorgtime,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.2778
+sorgtime,Makanan & Minuman,3,"berpuasa dalam lapar dan bertahan dalam luka, gaza menanti ramadhan yang lebih bahagia",Anak & Keluarga,0.2709
+steaky steak,Makanan & Minuman,1,the cookout,Musik,0.365
+steaky steak,Makanan & Minuman,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.2987
+steaky steak,Makanan & Minuman,3,high school fest 2026,Musik,0.2795
+mie fasol,Makanan & Minuman,1,the cookout,Musik,0.3816
+mie fasol,Makanan & Minuman,2,"smartclass brevet a, b, dan c",Karir & Pengembangan Diri,0.3312
+mie fasol,Makanan & Minuman,3,demo ekskul,Musik,0.327
+ayam geprek juara,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.5003
+ayam geprek juara,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.4778
+ayam geprek juara,Makanan & Minuman,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.4396
+kako thai tea indonesia,Makanan & Minuman,1,festival musik nusantara,Musik,0.4717
+kako thai tea indonesia,Makanan & Minuman,2,the 4th malaysia vending machines business equipment expo,Marketing,0.4647
+kako thai tea indonesia,Makanan & Minuman,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.4596
+matcha michi,Makanan & Minuman,1,certified strategic business analyst (csba),Bisnis,0.4784
+matcha michi,Makanan & Minuman,2,certified forecasting and budget analyst (cfba),Bisnis,0.4695
+matcha michi,Makanan & Minuman,3,trip dieng bali jogja,Wisata & Liburan,0.4625
+cheese cake pop,Makanan & Minuman,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.6157
+cheese cake pop,Makanan & Minuman,2,nongkrong di warung kopi,Film & Sinema,0.4326
+cheese cake pop,Makanan & Minuman,3,festival musik nusantara,Musik,0.4319
+mie ayam grobakan,Makanan & Minuman,1,nongkrong di warung kopi,Film & Sinema,0.415
+mie ayam grobakan,Makanan & Minuman,2,bangun dapur indonesia di gaza palestina,Anak & Keluarga,0.3606
+mie ayam grobakan,Makanan & Minuman,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.3602
+batagor bandung dotcom,Makanan & Minuman,1,festival musik nusantara,Musik,0.5977
+batagor bandung dotcom,Makanan & Minuman,2,certified business process management professional (cbpmp),Bisnis,0.5248
+batagor bandung dotcom,Makanan & Minuman,3,trip dieng bali jogja,Wisata & Liburan,0.51
+donat missu,Makanan & Minuman,1,festival musik nusantara,Musik,0.6337
+donat missu,Makanan & Minuman,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.5172
+donat missu,Makanan & Minuman,3,pemutaran film pilihan karya garin nugroho: soegija (2012),Film & Sinema,0.4634
+tahu josjos,Makanan & Minuman,1,ai marketing on a shoestring: do more with less,Bisnis,0.4443
+tahu josjos,Makanan & Minuman,2,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.4293
+tahu josjos,Makanan & Minuman,3,nongkrong di warung kopi,Film & Sinema,0.4249
+wang odeng,Makanan & Minuman,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.4384
+wang odeng,Makanan & Minuman,2,nongkrong di warung kopi,Film & Sinema,0.4333
+wang odeng,Makanan & Minuman,3,online baking class salt bread chef rozma suhardi,Bisnis,0.3642
+nyam yam! fwb,Makanan & Minuman,1,konser penghormatan karya b. andoeska,Seni & Budaya,0.4237
+nyam yam! fwb,Makanan & Minuman,2,pelatihan dan sertifikasi: penerapan bahasa jepang di tempat kerja,Bisnis,0.3496
+nyam yam! fwb,Makanan & Minuman,3,wlt day - bandung,Bisnis,0.3495
+california fried chicken (cfc),Makanan & Minuman,1,certified chartered portfolio manager (cpm),Investasi & Saham,0.5308
+california fried chicken (cfc),Makanan & Minuman,2,certified forecasting and budget analyst (cfba),Bisnis,0.4775
+california fried chicken (cfc),Makanan & Minuman,3,certified business development manager (cbdm),Bisnis,0.4728
+roti joka,Makanan & Minuman,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.4231
+roti joka,Makanan & Minuman,2,nongkrong di warung kopi,Film & Sinema,0.4046
+roti joka,Makanan & Minuman,3,online baking class salt bread chef rozma suhardi,Bisnis,0.3956
+kepiting kompromi,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.4612
+kepiting kompromi,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.4037
+kepiting kompromi,Makanan & Minuman,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.3824
+siomay hore,Makanan & Minuman,1,konser penghormatan karya b. andoeska,Seni & Budaya,0.5252
+siomay hore,Makanan & Minuman,2,inochi,Makanan & Minuman,0.4861
+siomay hore,Makanan & Minuman,3,festival musik nusantara,Musik,0.4626
+roti bakar ametres,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.4017
+roti bakar ametres,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.3695
+roti bakar ametres,Makanan & Minuman,3,online baking class salt bread chef rozma suhardi,Bisnis,0.3678
+waralabakopi dot com,Makanan & Minuman,1,24/7 ai service desk: your business never sleeps,Bisnis,0.3895
+waralabakopi dot com,Makanan & Minuman,2,certified business process management professional (cbpmp),Bisnis,0.3859
+waralabakopi dot com,Makanan & Minuman,3,qualified business coach (qbc),Bisnis,0.3741
+teh kenanga,Makanan & Minuman,1,nongkrong di warung kopi,Film & Sinema,0.4452
+teh kenanga,Makanan & Minuman,2,live streaming wlt day - bandung,Bisnis,0.357
+teh kenanga,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.3536
+pentol tetelan membara,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.4012
+pentol tetelan membara,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.3981
+pentol tetelan membara,Makanan & Minuman,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.3872
+roti kapiten,Makanan & Minuman,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.3863
+roti kapiten,Makanan & Minuman,2,nongkrong di warung kopi,Film & Sinema,0.3761
+roti kapiten,Makanan & Minuman,3,vibing at prawirotaman,Wisata & Liburan,0.3662
+laundryklin,Laundry & Jasa Kebersihan,1,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.379
+laundryklin,Laundry & Jasa Kebersihan,2,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.3467
+laundryklin,Laundry & Jasa Kebersihan,3,certified business process management professional (cbpmp),Bisnis,0.344
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,1,certified international parenting specialist (cips),Anak & Keluarga,0.5072
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,2,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.4674
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.4618
+dr. laundry,Laundry & Jasa Kebersihan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.3845
+dr. laundry,Laundry & Jasa Kebersihan,2,ai health check: is ai actually helping your business?,Bisnis,0.3344
+dr. laundry,Laundry & Jasa Kebersihan,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.3141
+oneproklin,Laundry & Jasa Kebersihan,1,automate your business: no-code ai workshop for small teams,Bisnis,0.4823
+oneproklin,Laundry & Jasa Kebersihan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.4648
+oneproklin,Laundry & Jasa Kebersihan,3,put your business on autopilot with ai workflows,Bisnis,0.4486
+diente de leon laundry,Laundry & Jasa Kebersihan,1,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.2994
+diente de leon laundry,Laundry & Jasa Kebersihan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.2485
+diente de leon laundry,Laundry & Jasa Kebersihan,3,put your business on autopilot with ai workflows,Bisnis,0.2261
+netto laundromat,Laundry & Jasa Kebersihan,1,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.3933
+netto laundromat,Laundry & Jasa Kebersihan,2,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.3763
+netto laundromat,Laundry & Jasa Kebersihan,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.3472
+dr. shoes,Laundry & Jasa Kebersihan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.3738
+dr. shoes,Laundry & Jasa Kebersihan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.3279
+dr. shoes,Laundry & Jasa Kebersihan,3,certified international serology professional (cisp),Kesehatan & Kebugaran,0.2932
+dressed laundry,Laundry & Jasa Kebersihan,1,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.3403
+dressed laundry,Laundry & Jasa Kebersihan,2,"prompting to production: documented, evaluated ai workflows",Marketing,0.3232
+dressed laundry,Laundry & Jasa Kebersihan,3,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.3208
+bamboo laundry,Laundry & Jasa Kebersihan,1,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.3661
+bamboo laundry,Laundry & Jasa Kebersihan,2,"sempurnakan ramadhan, bahagiakan hati dengan sedekah mushaf al-qur an",Anak & Keluarga,0.3171
+bamboo laundry,Laundry & Jasa Kebersihan,3,mari muliakan anak yatim - dompet dhuafa,Anak & Keluarga,0.309
+procool,Laundry & Jasa Kebersihan,1,ai health check: is ai actually helping your business?,Bisnis,0.4171
+procool,Laundry & Jasa Kebersihan,2,certified international supply chain professional (ciscp),Anak & Keluarga,0.3877
+procool,Laundry & Jasa Kebersihan,3,automate your business: no-code ai workshop for small teams,Bisnis,0.3853
+black white cleaner,Laundry & Jasa Kebersihan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.3976
+black white cleaner,Laundry & Jasa Kebersihan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.3595
+black white cleaner,Laundry & Jasa Kebersihan,3,certified business process management professional (cbpmp),Bisnis,0.3582
+soc.clean,Laundry & Jasa Kebersihan,1,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.5237
+soc.clean,Laundry & Jasa Kebersihan,2,festival musik nusantara,Musik,0.4838
+soc.clean,Laundry & Jasa Kebersihan,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.4743
+oneprojasa,Laundry & Jasa Kebersihan,1,private class prosthetic arts (dan factory karya) bersama nusaarts javawood studios academy,Film & Sinema,0.3641
+oneprojasa,Laundry & Jasa Kebersihan,2,ai health check: is ai actually helping your business?,Bisnis,0.3527
+oneprojasa,Laundry & Jasa Kebersihan,3,certified business process management professional (cbpmp),Bisnis,0.346
+clothes laundry,Laundry & Jasa Kebersihan,1,ai marketing on a shoestring: do more with less,Bisnis,0.3477
+clothes laundry,Laundry & Jasa Kebersihan,2,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.3394
+clothes laundry,Laundry & Jasa Kebersihan,3,"prompting to production: documented, evaluated ai workflows",Marketing,0.315
+pineleaf,Laundry & Jasa Kebersihan,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.3276
+pineleaf,Laundry & Jasa Kebersihan,2,wlt day - bandung,Bisnis,0.2953
+pineleaf,Laundry & Jasa Kebersihan,3,24/7 ai service desk: your business never sleeps,Bisnis,0.288
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,1,certified international serology professional (cisp),Kesehatan & Kebugaran,0.5005
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.4969
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,3,certified international osha professional (ciop),Kesehatan & Kebugaran,0.4833
+curves indonesia,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: pengelola k3 perkantoran,Kesehatan & Kebugaran,0.4401
+curves indonesia,Kesehatan & Kecantikan,2,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.4351
+curves indonesia,Kesehatan & Kecantikan,3,"perplexity lab: research, sources and evidence checking",Bisnis,0.43
+dv beauty center,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: manager sdm,Bisnis,0.4525
+dv beauty center,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi: staf sdm,Kesehatan & Kebugaran,0.4172
+dv beauty center,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi: supervisor sdm,Bisnis,0.4161
+medika hub,Kesehatan & Kecantikan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.4202
+medika hub,Kesehatan & Kecantikan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.4167
+medika hub,Kesehatan & Kecantikan,3,ai health check: is ai actually helping your business?,Bisnis,0.4072
+moz5 salon muslimah,Kesehatan & Kecantikan,1,makmurkan masjid dt gaza palestina,Pendidikan & Beasiswa,0.5925
+moz5 salon muslimah,Kesehatan & Kecantikan,2,perluasan masjid dt gegerkalong,Pendidikan & Beasiswa,0.5556
+moz5 salon muslimah,Kesehatan & Kecantikan,3,"sempurnakan ramadhan, bahagiakan hati dengan sedekah mushaf al-qur an",Anak & Keluarga,0.4643
+asata esthetique,Kesehatan & Kecantikan,1,certified international serology professional (cisp),Kesehatan & Kebugaran,0.3897
+asata esthetique,Kesehatan & Kecantikan,2,certified international osha professional (ciop),Kesehatan & Kebugaran,0.3454
+asata esthetique,Kesehatan & Kecantikan,3,certified international parenting specialist (cips),Anak & Keluarga,0.3214
+nana dental care,Kesehatan & Kecantikan,1,certified international parenting specialist (cips),Anak & Keluarga,0.4
+nana dental care,Kesehatan & Kecantikan,2,certified chartered portfolio manager (cpm),Investasi & Saham,0.3757
+nana dental care,Kesehatan & Kecantikan,3,certified business process management professional (cbpmp),Bisnis,0.3505
+deft barber,Kesehatan & Kecantikan,1,ai health check: is ai actually helping your business?,Bisnis,0.3673
+deft barber,Kesehatan & Kecantikan,2,"prompting to production: documented, evaluated ai workflows",Marketing,0.326
+deft barber,Kesehatan & Kecantikan,3,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.3243
+serious cut barbershop,Kesehatan & Kecantikan,1,ai health check: is ai actually helping your business?,Bisnis,0.3979
+serious cut barbershop,Kesehatan & Kecantikan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.2957
+serious cut barbershop,Kesehatan & Kecantikan,3,qualified business coach (qbc),Bisnis,0.2851
+queen beauty glow,Kesehatan & Kecantikan,1,festival musik nusantara,Musik,0.4814
+queen beauty glow,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi digital marketing,Marketing,0.4668
+queen beauty glow,Kesehatan & Kecantikan,3,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.4502
+hitz barbershop,Kesehatan & Kecantikan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.3206
+hitz barbershop,Kesehatan & Kecantikan,2,nongkrong di warung kopi,Film & Sinema,0.3134
+hitz barbershop,Kesehatan & Kecantikan,3,wlt day - bandung,Bisnis,0.2906
+zafaran beauty and spa,Kesehatan & Kecantikan,1,wisata kampoeng koena,Wisata & Liburan,0.4255
+zafaran beauty and spa,Kesehatan & Kecantikan,2,perluasan masjid dt gegerkalong,Pendidikan & Beasiswa,0.4183
+zafaran beauty and spa,Kesehatan & Kecantikan,3,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.388
+ella skincare,Kesehatan & Kecantikan,1,online baking class salt bread chef rozma suhardi,Bisnis,0.3164
+ella skincare,Kesehatan & Kecantikan,2,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.3163
+ella skincare,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.3018
+apotek pasfarma,Kesehatan & Kecantikan,1,ai health check: is ai actually helping your business?,Bisnis,0.4078
+apotek pasfarma,Kesehatan & Kecantikan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.3443
+apotek pasfarma,Kesehatan & Kecantikan,3,certified chartered portfolio manager (cpm),Investasi & Saham,0.3417
+mediquota clinic,Kesehatan & Kecantikan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.5451
+mediquota clinic,Kesehatan & Kecantikan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.5418
+mediquota clinic,Kesehatan & Kecantikan,3,certified business process management professional (cbpmp),Bisnis,0.4832
+fitgenics club,Kesehatan & Kecantikan,1,business ai accelerator: ai marketing and customer messaging,Bisnis,0.5032
+fitgenics club,Kesehatan & Kecantikan,2,kickfest 2026,Fashion & Kecantikan,0.4514
+fitgenics club,Kesehatan & Kecantikan,3,chatgpt lab: everyday productivity and writing,Bisnis,0.4495
+pijat keluarga ningrat,Kesehatan & Kecantikan,1,mari muliakan anak yatim - dompet dhuafa,Anak & Keluarga,0.5701
+pijat keluarga ningrat,Kesehatan & Kecantikan,2,certified international parenting specialist (cips),Anak & Keluarga,0.5109
+pijat keluarga ningrat,Kesehatan & Kecantikan,3,"berpuasa dalam lapar dan bertahan dalam luka, gaza menanti ramadhan yang lebih bahagia",Anak & Keluarga,0.4683
+apotek farmapoint,Kesehatan & Kecantikan,1,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.4555
+apotek farmapoint,Kesehatan & Kecantikan,2,certified international serology professional (cisp),Kesehatan & Kebugaran,0.389
+apotek farmapoint,Kesehatan & Kecantikan,3,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.385
+kayuputih family reflexology,Kesehatan & Kecantikan,1,workshop on angklung,Anak & Keluarga,0.423
+kayuputih family reflexology,Kesehatan & Kecantikan,2,"berpuasa dalam lapar dan bertahan dalam luka, gaza menanti ramadhan yang lebih bahagia",Anak & Keluarga,0.4097
+kayuputih family reflexology,Kesehatan & Kecantikan,3,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.3824
+kawan the cut,Kesehatan & Kecantikan,1,ai health check: is ai actually helping your business?,Bisnis,0.265
+kawan the cut,Kesehatan & Kecantikan,2,qualified business coach (qbc),Bisnis,0.2413
+kawan the cut,Kesehatan & Kecantikan,3,24/7 ai service desk: your business never sleeps,Bisnis,0.2402
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,1,certified chartered portfolio manager (cpm),Investasi & Saham,0.3365
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.3267
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.325
+rene baby shop,Anak & Balita,1,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.5002
+rene baby shop,Anak & Balita,2,certified international parenting specialist (cips),Anak & Keluarga,0.4743
+rene baby shop,Anak & Balita,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.4204
+mitra indonesia cerdas,Anak & Balita,1,certified international parenting specialist (cips),Anak & Keluarga,0.6424
+mitra indonesia cerdas,Anak & Balita,2,festival musik nusantara,Musik,0.5514
+mitra indonesia cerdas,Anak & Balita,3,chatgpt lab: everyday productivity and writing,Bisnis,0.5146
+nayz spot,Anak & Balita,1,certified international parenting specialist (cips),Anak & Keluarga,0.4425
+nayz spot,Anak & Balita,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.3846
+nayz spot,Anak & Balita,3,"smartclass brevet a, b, dan c",Karir & Pengembangan Diri,0.3626
+ayotumbuh by happy bear,Anak & Balita,1,mari muliakan anak yatim - dompet dhuafa,Anak & Keluarga,0.4799
+ayotumbuh by happy bear,Anak & Balita,2,certified international parenting specialist (cips),Anak & Keluarga,0.4667
+ayotumbuh by happy bear,Anak & Balita,3,holiday program,Anak & Keluarga,0.4509
+codero,Anak & Balita,1,"scamproof: deepfakes, ai fraud digital self-defence",Anak & Keluarga,0.4487
+codero,Anak & Balita,2,certified international parenting specialist (cips),Anak & Keluarga,0.4018
+codero,Anak & Balita,3,chatgpt lab: everyday productivity and writing,Bisnis,0.3933
+arhamart,Retail & Minimarket,1,ai marketing on a shoestring: do more with less,Bisnis,0.6
+arhamart,Retail & Minimarket,2,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.4642
+arhamart,Retail & Minimarket,3,"prompting to production: documented, evaluated ai workflows",Marketing,0.4528
+abo meatshop,Retail & Minimarket,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.4327
+abo meatshop,Retail & Minimarket,2,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.3996
+abo meatshop,Retail & Minimarket,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.3898
+mayur fresh mart,Retail & Minimarket,1,ai marketing on a shoestring: do more with less,Bisnis,0.4317
+mayur fresh mart,Retail & Minimarket,2,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.4038
+mayur fresh mart,Retail & Minimarket,3,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.3687
+mitloin,Retail & Minimarket,1,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.4057
+mitloin,Retail & Minimarket,2,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.3737
+mitloin,Retail & Minimarket,3,ai marketing on a shoestring: do more with less,Bisnis,0.3316
+best meat point,Retail & Minimarket,1,bangun dapur indonesia di gaza palestina,Anak & Keluarga,0.445
+best meat point,Retail & Minimarket,2,festival musik nusantara,Musik,0.3852
+best meat point,Retail & Minimarket,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.3329
+solophoto,Lainnya,1,"scamproof: deepfakes, ai fraud digital self-defence",Anak & Keluarga,0.41
+solophoto,Lainnya,2,pelatihan dan sertifikasi: personal assistant,Bisnis,0.3679
+solophoto,Lainnya,3,open campus usni x indozone 2026,Pendidikan & Beasiswa,0.367
+sprint vending mesin cuci helm otomatis,Lainnya,1,"prompting to production: documented, evaluated ai workflows",Marketing,0.4846
+sprint vending mesin cuci helm otomatis,Lainnya,2,gemini lab: google workspace and multimodal ai,Kesehatan & Kebugaran,0.4363
+sprint vending mesin cuci helm otomatis,Lainnya,3,automate your business: no-code ai workshop for small teams,Bisnis,0.4354
+coolio barbershop,Lainnya,1,qualified business coach (qbc),Bisnis,0.3725
+coolio barbershop,Lainnya,2,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.3662
+coolio barbershop,Lainnya,3,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.356
+sour sally yogulato,Lainnya,1,nongkrong di warung kopi,Film & Sinema,0.3636
+sour sally yogulato,Lainnya,2,online baking class salt bread chef rozma suhardi,Bisnis,0.3381
+sour sally yogulato,Lainnya,3,baywalk comedy cup 2 - grand final show,Standup Comedy,0.296
+the parfum bar,Lainnya,1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.3852
+the parfum bar,Lainnya,2,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.3548
+the parfum bar,Lainnya,3,ai marketing on a shoestring: do more with less,Bisnis,0.3527
+karet gas sultan,Lainnya,1,nongkrong di warung kopi,Film & Sinema,0.35
+karet gas sultan,Lainnya,2,the 4th malaysia vending machines business equipment expo,Marketing,0.3126
+karet gas sultan,Lainnya,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.2846
+vectogreen,Lainnya,1,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.4805
+vectogreen,Lainnya,2,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.4802
+vectogreen,Lainnya,3,tactical year-end strategy: closing 2026 respectfully and prepare for 2027 turbulence,Bisnis,0.4786

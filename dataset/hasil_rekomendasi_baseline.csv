@@ -1,0 +1,397 @@
+nama_umkm,kategori_umkm,ranking,nama_event,kategori_event,similarity_score
+gorillaz,Otomotif,1,inochi,Makanan & Minuman,0.0842
+gorillaz,Otomotif,2,festival musik nusantara,Musik,0.0758
+gorillaz,Otomotif,3,barcode gokart,Anak & Keluarga,0.0438
+ijm (istana jaya makmur),Otomotif,1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0703
+ijm (istana jaya makmur),Otomotif,2,pelatihan dan sertifikasi: ahli k3,Kesehatan & Kebugaran,0.0535
+ijm (istana jaya makmur),Otomotif,3,pelatihan microsoft business intelligence,Bisnis,0.0521
+oke otoparts,Otomotif,1,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.0763
+oke otoparts,Otomotif,2,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.0709
+oke otoparts,Otomotif,3,put your business on autopilot with ai workflows,Bisnis,0.0674
+autoclean waterless,Otomotif,1,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.0786
+autoclean waterless,Otomotif,2,pelatihan dan sertifikasi: pemasaran ekspor digital,Bisnis,0.0752
+autoclean waterless,Otomotif,3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.0686
+tav mobil,Otomotif,1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0707
+tav mobil,Otomotif,2,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.0629
+tav mobil,Otomotif,3,rencang 2026: utak atik otak,Makanan & Minuman,0.0542
+mobilmint,Otomotif,1,certified forecasting and budget analyst (cfba),Bisnis,0.0534
+mobilmint,Otomotif,2,give of hope,Kesehatan & Kebugaran,0.0436
+mobilmint,Otomotif,3,askala 44,Musik,0.0402
+zerone autocare,Otomotif,1,pelatihan dan sertifikasi: penerapan bahasa jepang di tempat kerja,Bisnis,0.0877
+zerone autocare,Otomotif,2,pelatihan dan sertifikasi: pemasaran ekspor digital,Bisnis,0.0734
+zerone autocare,Otomotif,3,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.0672
+topcoat,Otomotif,1,nusantara 2. 0 oleh sanggar tari mustika ayu,Seni & Budaya,0.1438
+topcoat,Otomotif,2,demo ekskul,Musik,0.1292
+topcoat,Otomotif,3,demo ekskul,Musik,0.1292
+proban,Otomotif,1,before iftar - 2027,Keagamaan,0.0754
+proban,Otomotif,2,pelatihan dan sertifikasi: pemasaran ekspor digital,Bisnis,0.0588
+proban,Otomotif,3,pelatihan dan sertifikasi: penata penjualan (sales executive),Bisnis,0.0579
+hydrophobic lab,Otomotif,1,malang design wave - visit studio,Game & E-sports,0.0806
+hydrophobic lab,Otomotif,2,barcode gokart,Anak & Keluarga,0.0592
+hydrophobic lab,Otomotif,3,pelatihan microsoft business intelligence,Bisnis,0.0542
+dfsk & seres,Otomotif,1,pelatihan dan sertifikasi profesi pendamping umkm digital,Bisnis,0.0629
+dfsk & seres,Otomotif,2,ogfc at jakarta,Olahraga,0.0582
+dfsk & seres,Otomotif,3,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.0467
+shop & drive,Otomotif,1,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.1237
+shop & drive,Otomotif,2,the 4th malaysia vending machines business equipment expo,Marketing,0.0844
+shop & drive,Otomotif,3,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.0836
+cucian motor sepuluh ribu (cmsr),Otomotif,1,worship night,Musik,0.0868
+cucian motor sepuluh ribu (cmsr),Otomotif,2,contoh starion 2026,Olahraga,0.0716
+cucian motor sepuluh ribu (cmsr),Otomotif,3,kirim bantuan kemanusiaan untuk rakyat gaza,Anak & Keluarga,0.0668
+xto car care,Otomotif,1,pelatihan dan sertifikasi: ahli k3,Kesehatan & Kebugaran,0.0748
+xto car care,Otomotif,2,pelatihan dan sertifikasi: kewirausahan industri (certificate iii in entrepreneurship),Bisnis,0.0663
+xto car care,Otomotif,3,pelatihan uji kompetensi bnsp perpajakan,Investasi & Saham,0.0575
+fortunaclean,Bisnis Jasa,1,pelatihan dan sertifikasi: staff hubungan masyarakat (public relation officer),Bisnis,0.0702
+fortunaclean,Bisnis Jasa,2,mining and resources services ai integration field lab,Bisnis,0.0662
+fortunaclean,Bisnis Jasa,3,certified business process management professional (cbpmp),Bisnis,0.0557
+lion parcel,Bisnis Jasa,1,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0995
+lion parcel,Bisnis Jasa,2,zakat untuk palestina,Kesehatan & Kebugaran,0.0769
+lion parcel,Bisnis Jasa,3,before iftar - 2027,Keagamaan,0.0712
+maxim transportasi online,Bisnis Jasa,1,24/7 ai service desk: your business never sleeps,Bisnis,0.1296
+maxim transportasi online,Bisnis Jasa,2,ai marketing on a shoestring: do more with less,Bisnis,0.113
+maxim transportasi online,Bisnis Jasa,3,put your business on autopilot with ai workflows,Bisnis,0.1016
+rpx outlet,Bisnis Jasa,1,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.0733
+rpx outlet,Bisnis Jasa,2,certified international tax analyst (cita),Bisnis,0.0659
+rpx outlet,Bisnis Jasa,3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.0602
+probangundesign,"Furniture, Konstruksi, Properti",1,construction and engineering ai integration field lab,Kesehatan & Kebugaran,0.0905
+probangundesign,"Furniture, Konstruksi, Properti",2,24/7 ai service desk: your business never sleeps,Bisnis,0.0421
+probangundesign,"Furniture, Konstruksi, Properti",3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.0387
+keding,"Furniture, Konstruksi, Properti",1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0836
+keding,"Furniture, Konstruksi, Properti",2,construction and engineering ai integration field lab,Kesehatan & Kebugaran,0.0759
+keding,"Furniture, Konstruksi, Properti",3,pelatihan dan sertifikasi: penata penjualan (sales executive),Bisnis,0.0539
+eastons indonesia,"Furniture, Konstruksi, Properti",1,pelatihan dan sertifikasi digital marketing,Marketing,0.0722
+eastons indonesia,"Furniture, Konstruksi, Properti",2,zakat untuk palestina,Kesehatan & Kebugaran,0.0621
+eastons indonesia,"Furniture, Konstruksi, Properti",3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.0595
+panda art studio,"Pendidikan, Kursus, Pelatihan",1,malang design wave - visit studio,Game & E-sports,0.1542
+panda art studio,"Pendidikan, Kursus, Pelatihan",2,contoh starion 2026,Olahraga,0.0897
+panda art studio,"Pendidikan, Kursus, Pelatihan",3,konser penghormatan karya b. andoeska,Seni & Budaya,0.0803
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",1,festival musik nusantara,Musik,0.0695
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0693
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",3,spectro 4 journey of harmony sma santo thomas 2 medan,Seni & Budaya,0.0622
+eye level,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: personal assistant,Bisnis,0.1253
+eye level,"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: secretary,Bisnis,0.1014
+eye level,"Pendidikan, Kursus, Pelatihan",3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0814
+mogami drawing,"Pendidikan, Kursus, Pelatihan",1,festival musik nusantara,Musik,0.0772
+mogami drawing,"Pendidikan, Kursus, Pelatihan",2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0655
+mogami drawing,"Pendidikan, Kursus, Pelatihan",3,"satu niat, banyak manfaat",Pendidikan & Beasiswa,0.0553
+aha right brain,"Pendidikan, Kursus, Pelatihan",1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0831
+aha right brain,"Pendidikan, Kursus, Pelatihan",2,"perplexity lab: research, sources and evidence checking",Bisnis,0.0803
+aha right brain,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: penata penjualan (sales executive),Bisnis,0.0634
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",1,high school fest 2026,Musik,0.2669
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",2,janice tjen live: game. set. celebrate,Game & E-sports,0.117
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",3,certified forecasting and budget analyst (cfba),Bisnis,0.0898
+quipper school premium,"Pendidikan, Kursus, Pelatihan",1,high school fest 2026,Musik,0.1568
+quipper school premium,"Pendidikan, Kursus, Pelatihan",2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.111
+quipper school premium,"Pendidikan, Kursus, Pelatihan",3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.0566
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",1,festival musik nusantara,Musik,0.1265
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",2,business ai accelerator: ai marketing and customer messaging,Bisnis,0.0987
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",3,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0568
+stella maris,"Pendidikan, Kursus, Pelatihan",1,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.1074
+stella maris,"Pendidikan, Kursus, Pelatihan",2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.1017
+stella maris,"Pendidikan, Kursus, Pelatihan",3,spectro 4 journey of harmony sma santo thomas 2 medan,Seni & Budaya,0.0845
+nec,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: personal assistant,Bisnis,0.1388
+nec,"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: secretary,Bisnis,0.1108
+nec,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.071
+robota robotics school,"Pendidikan, Kursus, Pelatihan",1,high school fest 2026,Musik,0.1405
+robota robotics school,"Pendidikan, Kursus, Pelatihan",2,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.0789
+robota robotics school,"Pendidikan, Kursus, Pelatihan",3,primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.0787
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.1464
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",2,"berbagi al-qur'an untuk santri, penghafal qur'an dan yang membutuhkan",Pendidikan & Beasiswa,0.1137
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",3,"sempurnakan ramadhan, bahagiakan hati dengan sedekah mushaf al-qur an",Anak & Keluarga,0.1127
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: personal assistant,Bisnis,0.1189
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: secretary,Bisnis,0.1078
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.0784
+bimba gembira,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: personal assistant,Bisnis,0.1474
+bimba gembira,"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: secretary,Bisnis,0.1268
+bimba gembira,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.1138
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",1,science show,Sains & Teknologi,0.0938
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0795
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",3,online baking class salt bread chef rozma suhardi,Bisnis,0.0731
+bintang baca,"Pendidikan, Kursus, Pelatihan",1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0513
+bintang baca,"Pendidikan, Kursus, Pelatihan",2,human resources and ai,Anak & Keluarga,0.0485
+bintang baca,"Pendidikan, Kursus, Pelatihan",3,psc pelatihan brevet pajak a b offline reguler,Investasi & Saham,0.0468
+eden everyday english,"Pendidikan, Kursus, Pelatihan",1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0843
+eden everyday english,"Pendidikan, Kursus, Pelatihan",2,certified international professional negotiator (cipn),Anak & Keluarga,0.0615
+eden everyday english,"Pendidikan, Kursus, Pelatihan",3,human resources and ai,Anak & Keluarga,0.0508
+atv adventure indonesia,Hiburan & Hobi,1,dodola tropical beach party tour,Wisata & Liburan,0.125
+atv adventure indonesia,Hiburan & Hobi,2,mining and resources services ai integration field lab,Bisnis,0.0974
+atv adventure indonesia,Hiburan & Hobi,3,construction and engineering ai integration field lab,Kesehatan & Kebugaran,0.0909
+al arashy tour & travel,Penginapan & Agen Travel,1,makmurkan masjid dt gaza palestina,Pendidikan & Beasiswa,0.1043
+al arashy tour & travel,Penginapan & Agen Travel,2,perluasan masjid dt gegerkalong,Pendidikan & Beasiswa,0.1026
+al arashy tour & travel,Penginapan & Agen Travel,3,dodola tropical beach party tour,Wisata & Liburan,0.1009
+merah travelnusa,Penginapan & Agen Travel,1,dodola tropical beach party tour,Wisata & Liburan,0.1401
+merah travelnusa,Penginapan & Agen Travel,2,new year's eve celebration 2027: tropical glow,Musik,0.1401
+merah travelnusa,Penginapan & Agen Travel,3,wisata kampoeng koena,Wisata & Liburan,0.1358
+multilink indonesia,Komputer & Teknologi,1,malang design wave - visit studio,Game & E-sports,0.0614
+multilink indonesia,Komputer & Teknologi,2,pelatihan dan sertifikasi: social media marketing,Bisnis,0.059
+multilink indonesia,Komputer & Teknologi,3,gemini lab: google workspace and multimodal ai,Kesehatan & Kebugaran,0.0573
+es duren sultan,Makanan & Minuman,1,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.0509
+es duren sultan,Makanan & Minuman,2,rencang 2026: utak atik otak,Makanan & Minuman,0.0461
+es duren sultan,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0446
+teh talua malimpah mak datuak,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.0878
+teh talua malimpah mak datuak,Makanan & Minuman,2,inochi,Makanan & Minuman,0.0635
+teh talua malimpah mak datuak,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.0625
+wisco,Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.1193
+wisco,Makanan & Minuman,2,special show senandung tiga arah,Musik,0.1054
+wisco,Makanan & Minuman,3,inochi,Makanan & Minuman,0.0958
+bola obi raos,Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.0884
+bola obi raos,Makanan & Minuman,2,bupati cup volleyball championship festival,Olahraga,0.0657
+bola obi raos,Makanan & Minuman,3,"scamproof: deepfakes, ai fraud digital self-defence",Anak & Keluarga,0.0543
+bebek terminal,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.092
+bebek terminal,Makanan & Minuman,2,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0847
+bebek terminal,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.0661
+gokuah,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.1253
+gokuah,Makanan & Minuman,2,a night with michelle purnomo,Musik,0.0691
+gokuah,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0666
+mie ayam cabe uleg rawamangun,Makanan & Minuman,1,rawamangun festival 2026,Musik,0.1446
+mie ayam cabe uleg rawamangun,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.0538
+mie ayam cabe uleg rawamangun,Makanan & Minuman,3,baywalk comedy cup 2 - grand final show,Standup Comedy,0.0534
+bakso batok bang toyib,Makanan & Minuman,1,inochi,Makanan & Minuman,0.0785
+bakso batok bang toyib,Makanan & Minuman,2,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0757
+bakso batok bang toyib,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.0752
+gerobak cokelat,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.1185
+gerobak cokelat,Makanan & Minuman,2,media festival,Musik,0.096
+gerobak cokelat,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0943
+sam deni homemade,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.1174
+sam deni homemade,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.0968
+sam deni homemade,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.0699
+ngemiloh,Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.0921
+ngemiloh,Makanan & Minuman,2,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0861
+ngemiloh,Makanan & Minuman,3,inochi,Makanan & Minuman,0.0781
+teh candu,Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.0982
+teh candu,Makanan & Minuman,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.0954
+teh candu,Makanan & Minuman,3,special show senandung tiga arah,Musik,0.0844
+gilacoklatz,Makanan & Minuman,1,inochi,Makanan & Minuman,0.1198
+gilacoklatz,Makanan & Minuman,2,rencang 2026: utak atik otak,Makanan & Minuman,0.1151
+gilacoklatz,Makanan & Minuman,3,primeclass sma / ma (senior high school) - cambridge curriculum,Seni & Budaya,0.0999
+gaga gelato,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.1088
+gaga gelato,Makanan & Minuman,2,inochi,Makanan & Minuman,0.0878
+gaga gelato,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.0776
+rice boyz,Makanan & Minuman,1,demo ekskul,Musik,0.1022
+rice boyz,Makanan & Minuman,2,demo ekskul,Musik,0.1022
+rice boyz,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.0966
+sorgtime,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.103
+sorgtime,Makanan & Minuman,2,bangun dapur indonesia di gaza palestina,Anak & Keluarga,0.1001
+sorgtime,Makanan & Minuman,3,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.0737
+steaky steak,Makanan & Minuman,1,international textile expo (intex) indonesia 2026,Fashion & Kecantikan,0.0721
+steaky steak,Makanan & Minuman,2,kristmasfestsary 2026,Musik,0.0707
+steaky steak,Makanan & Minuman,3,"hacktiv8 open house: 2026 unpacked, your 2027 game plan",Game & E-sports,0.0515
+mie fasol,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.087
+mie fasol,Makanan & Minuman,2,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0654
+mie fasol,Makanan & Minuman,3,festival musik nusantara,Musik,0.0536
+ayam geprek juara,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.072
+ayam geprek juara,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.057
+ayam geprek juara,Makanan & Minuman,3,pelatihan sertifikasi nasional bnsp-ri skema okupasi sales marketing manager,Bisnis,0.0567
+kako thai tea indonesia,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.0748
+kako thai tea indonesia,Makanan & Minuman,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.0662
+kako thai tea indonesia,Makanan & Minuman,3,ai health check: is ai actually helping your business?,Bisnis,0.0524
+matcha michi,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0746
+matcha michi,Makanan & Minuman,2,pelatihan dan sertifikasi digital marketing,Marketing,0.0612
+matcha michi,Makanan & Minuman,3,certified chartered portfolio manager (cpm),Investasi & Saham,0.051
+cheese cake pop,Makanan & Minuman,1,media festival,Musik,0.1164
+cheese cake pop,Makanan & Minuman,2,festival musik nusantara,Musik,0.0914
+cheese cake pop,Makanan & Minuman,3,barcode gokart,Anak & Keluarga,0.0877
+mie ayam grobakan,Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.0619
+mie ayam grobakan,Makanan & Minuman,2,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0601
+mie ayam grobakan,Makanan & Minuman,3,inochi,Makanan & Minuman,0.0593
+batagor bandung dotcom,Makanan & Minuman,1,pelatihan dan sertifikasi digital marketing,Marketing,0.1009
+batagor bandung dotcom,Makanan & Minuman,2,rencang 2026: utak atik otak,Makanan & Minuman,0.0735
+batagor bandung dotcom,Makanan & Minuman,3,barcode gokart,Anak & Keluarga,0.0615
+donat missu,Makanan & Minuman,1,media festival,Musik,0.0804
+donat missu,Makanan & Minuman,2,barcode gokart,Anak & Keluarga,0.0679
+donat missu,Makanan & Minuman,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0675
+tahu josjos,Makanan & Minuman,1,spectro 4 journey of harmony sma santo thomas 2 medan,Seni & Budaya,0.1369
+tahu josjos,Makanan & Minuman,2,bangun dapur indonesia di gaza palestina,Anak & Keluarga,0.0919
+tahu josjos,Makanan & Minuman,3,"scamproof: deepfakes, ai fraud digital self-defence",Anak & Keluarga,0.0884
+wang odeng,Makanan & Minuman,1,inochi,Makanan & Minuman,0.0549
+wang odeng,Makanan & Minuman,2,special show senandung tiga arah,Musik,0.0482
+wang odeng,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.043
+nyam yam! fwb,Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.0939
+nyam yam! fwb,Makanan & Minuman,2,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0821
+nyam yam! fwb,Makanan & Minuman,3,kickfest 2026,Fashion & Kecantikan,0.066
+california fried chicken (cfc),Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.1138
+california fried chicken (cfc),Makanan & Minuman,2,data readiness for ai integration,Bisnis,0.0686
+california fried chicken (cfc),Makanan & Minuman,3,special show senandung tiga arah,Musik,0.0495
+roti joka,Makanan & Minuman,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.0769
+roti joka,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.0766
+roti joka,Makanan & Minuman,3,pelatihan dan sertifikasi: pemasaran ekspor digital,Bisnis,0.0638
+kepiting kompromi,Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.1566
+kepiting kompromi,Makanan & Minuman,2,demo ekskul,Musik,0.1305
+kepiting kompromi,Makanan & Minuman,3,demo ekskul,Musik,0.1305
+siomay hore,Makanan & Minuman,1,rawamangun festival 2026,Musik,0.0649
+siomay hore,Makanan & Minuman,2,konser penghormatan karya b. andoeska,Seni & Budaya,0.0648
+siomay hore,Makanan & Minuman,3,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0634
+roti bakar ametres,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.0671
+roti bakar ametres,Makanan & Minuman,2,rencang 2026: utak atik otak,Makanan & Minuman,0.0616
+roti bakar ametres,Makanan & Minuman,3,inochi,Makanan & Minuman,0.0514
+waralabakopi dot com,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.1181
+waralabakopi dot com,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.0924
+waralabakopi dot com,Makanan & Minuman,3,"prompting to production: documented, evaluated ai workflows",Marketing,0.0849
+teh kenanga,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.128
+teh kenanga,Makanan & Minuman,2,rencang 2026: utak atik otak,Makanan & Minuman,0.0687
+teh kenanga,Makanan & Minuman,3,online baking class salt bread chef rozma suhardi,Bisnis,0.0677
+pentol tetelan membara,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0737
+pentol tetelan membara,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.0585
+pentol tetelan membara,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.0578
+roti kapiten,Makanan & Minuman,1,nongkrong di warung kopi,Film & Sinema,0.0892
+roti kapiten,Makanan & Minuman,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.0884
+roti kapiten,Makanan & Minuman,3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.0459
+laundryklin,Laundry & Jasa Kebersihan,1,muharram berbagi harapan untuk yatim palestina,Anak & Keluarga,0.1634
+laundryklin,Laundry & Jasa Kebersihan,2,pelatihan dan sertifikasi profesi pendamping umkm digital,Bisnis,0.0962
+laundryklin,Laundry & Jasa Kebersihan,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0758
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.1329
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,2,muharram berbagi harapan untuk yatim palestina,Anak & Keluarga,0.129
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,3,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.1117
+dr. laundry,Laundry & Jasa Kebersihan,1,business ai accelerator: ai marketing and customer messaging,Bisnis,0.0924
+dr. laundry,Laundry & Jasa Kebersihan,2,put your business on autopilot with ai workflows,Bisnis,0.0915
+dr. laundry,Laundry & Jasa Kebersihan,3,mining and resources services ai integration field lab,Bisnis,0.0904
+oneproklin,Laundry & Jasa Kebersihan,1,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.0746
+oneproklin,Laundry & Jasa Kebersihan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.0734
+oneproklin,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0676
+diente de leon laundry,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0591
+diente de leon laundry,Laundry & Jasa Kebersihan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.0416
+diente de leon laundry,Laundry & Jasa Kebersihan,3,closing main event: economics festival 2026,Bisnis,0.0387
+netto laundromat,Laundry & Jasa Kebersihan,1,chatgpt lab: everyday productivity and writing,Bisnis,0.0807
+netto laundromat,Laundry & Jasa Kebersihan,2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.0771
+netto laundromat,Laundry & Jasa Kebersihan,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.0767
+dr. shoes,Laundry & Jasa Kebersihan,1,give of hope,Kesehatan & Kebugaran,0.0642
+dr. shoes,Laundry & Jasa Kebersihan,2,chatgpt lab: everyday productivity and writing,Bisnis,0.0507
+dr. shoes,Laundry & Jasa Kebersihan,3,mining and resources services ai integration field lab,Bisnis,0.0483
+dressed laundry,Laundry & Jasa Kebersihan,1,qualified business coach (qbc),Bisnis,0.0694
+dressed laundry,Laundry & Jasa Kebersihan,2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0586
+dressed laundry,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: staff hubungan masyarakat (public relation officer),Bisnis,0.0563
+bamboo laundry,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.06
+bamboo laundry,Laundry & Jasa Kebersihan,2,business ai accelerator: ai marketing and customer messaging,Bisnis,0.035
+bamboo laundry,Laundry & Jasa Kebersihan,3,mining and resources services ai integration field lab,Bisnis,0.0331
+procool,Laundry & Jasa Kebersihan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.0459
+procool,Laundry & Jasa Kebersihan,2,escape to wonosobo,Wisata & Liburan,0.0407
+procool,Laundry & Jasa Kebersihan,3,24/7 ai service desk: your business never sleeps,Bisnis,0.0399
+black white cleaner,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0589
+black white cleaner,Laundry & Jasa Kebersihan,2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0495
+black white cleaner,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.031
+soc.clean,Laundry & Jasa Kebersihan,1,festival musik nusantara,Musik,0.0993
+soc.clean,Laundry & Jasa Kebersihan,2,barcode gokart,Anak & Keluarga,0.0778
+soc.clean,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0573
+oneprojasa,Laundry & Jasa Kebersihan,1,malang design wave - visit studio,Game & E-sports,0.0885
+oneprojasa,Laundry & Jasa Kebersihan,2,pelatihan dan sertifikasi: penata penjualan (sales executive),Bisnis,0.065
+oneprojasa,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0602
+clothes laundry,Laundry & Jasa Kebersihan,1,online baking class salt bread chef rozma suhardi,Bisnis,0.0776
+clothes laundry,Laundry & Jasa Kebersihan,2,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.0726
+clothes laundry,Laundry & Jasa Kebersihan,3,roadtointeraksifestival vol. 2: rumahsakit,Musik,0.0719
+pineleaf,Laundry & Jasa Kebersihan,1,barcode gokart,Anak & Keluarga,0.0586
+pineleaf,Laundry & Jasa Kebersihan,2,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0563
+pineleaf,Laundry & Jasa Kebersihan,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0561
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,1,give of hope,Kesehatan & Kebugaran,0.0445
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,2,closing main event: economics festival 2026,Bisnis,0.0419
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,3,kickfest 2026,Fashion & Kecantikan,0.0401
+curves indonesia,Kesehatan & Kecantikan,1,give of hope,Kesehatan & Kebugaran,0.0917
+curves indonesia,Kesehatan & Kecantikan,2,chatgpt lab: everyday productivity and writing,Bisnis,0.0878
+curves indonesia,Kesehatan & Kecantikan,3,a night with michelle purnomo,Musik,0.0841
+dv beauty center,Kesehatan & Kecantikan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.047
+dv beauty center,Kesehatan & Kecantikan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.0424
+dv beauty center,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi digital marketing,Marketing,0.04
+medika hub,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.0516
+medika hub,Kesehatan & Kecantikan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.0499
+medika hub,Kesehatan & Kecantikan,3,malang design wave - visit studio,Game & E-sports,0.0488
+moz5 salon muslimah,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: ahli k3,Kesehatan & Kebugaran,0.0423
+moz5 salon muslimah,Kesehatan & Kecantikan,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.0354
+moz5 salon muslimah,Kesehatan & Kecantikan,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.0321
+asata esthetique,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.0744
+asata esthetique,Kesehatan & Kecantikan,2,kickfest 2026,Fashion & Kecantikan,0.0732
+asata esthetique,Kesehatan & Kecantikan,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.0644
+nana dental care,Kesehatan & Kecantikan,1,certified chartered portfolio manager (cpm),Investasi & Saham,0.087
+nana dental care,Kesehatan & Kecantikan,2,certified international parenting specialist (cips),Anak & Keluarga,0.0792
+nana dental care,Kesehatan & Kecantikan,3,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0787
+deft barber,Kesehatan & Kecantikan,1,zakat untuk palestina,Kesehatan & Kebugaran,0.0672
+deft barber,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi: digital marketing berbasis kecerdasan buatan (artificial intelligence),Bisnis,0.0651
+deft barber,Kesehatan & Kecantikan,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.065
+serious cut barbershop,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: staff hubungan masyarakat (public relation officer),Bisnis,0.1144
+serious cut barbershop,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi: kewirausahan industri (certificate iii in entrepreneurship),Bisnis,0.1067
+serious cut barbershop,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi: personal assistant,Bisnis,0.0696
+queen beauty glow,Kesehatan & Kecantikan,1,muharram berbagi harapan untuk yatim palestina,Anak & Keluarga,0.1118
+queen beauty glow,Kesehatan & Kecantikan,2,new year's eve celebration 2027: tropical glow,Musik,0.0973
+queen beauty glow,Kesehatan & Kecantikan,3,workshop on angklung,Anak & Keluarga,0.0881
+hitz barbershop,Kesehatan & Kecantikan,1,give of hope,Kesehatan & Kebugaran,0.1115
+hitz barbershop,Kesehatan & Kecantikan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.0319
+hitz barbershop,Kesehatan & Kecantikan,3,certified international serology professional (cisp),Kesehatan & Kebugaran,0.0291
+zafaran beauty and spa,Kesehatan & Kecantikan,1,5 hari kelas akting intensif bersama verdi solaiman (des 2026),Anak & Keluarga,0.0688
+zafaran beauty and spa,Kesehatan & Kecantikan,2,rencang 2026: utak atik otak,Makanan & Minuman,0.0655
+zafaran beauty and spa,Kesehatan & Kecantikan,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0646
+ella skincare,Kesehatan & Kecantikan,1,"smartclass brevet a, b, dan c",Karir & Pengembangan Diri,0.0759
+ella skincare,Kesehatan & Kecantikan,2,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.0713
+ella skincare,Kesehatan & Kecantikan,3,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0705
+apotek pasfarma,Kesehatan & Kecantikan,1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0827
+apotek pasfarma,Kesehatan & Kecantikan,2,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.069
+apotek pasfarma,Kesehatan & Kecantikan,3,put your business on autopilot with ai workflows,Bisnis,0.0688
+mediquota clinic,Kesehatan & Kecantikan,1,24/7 ai service desk: your business never sleeps,Bisnis,0.0759
+mediquota clinic,Kesehatan & Kecantikan,2,give of hope,Kesehatan & Kebugaran,0.0699
+mediquota clinic,Kesehatan & Kecantikan,3,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.062
+fitgenics club,Kesehatan & Kecantikan,1,malang design wave - visit studio,Game & E-sports,0.1071
+fitgenics club,Kesehatan & Kecantikan,2,charity run lions club pekanbaru riau property x anak wisdom pekanbaru bersama indosat 5g,Anak & Keluarga,0.0927
+fitgenics club,Kesehatan & Kecantikan,3,high school fest 2026,Musik,0.0884
+pijat keluarga ningrat,Kesehatan & Kecantikan,1,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0726
+pijat keluarga ningrat,Kesehatan & Kecantikan,2,"berpuasa dalam lapar dan bertahan dalam luka, gaza menanti ramadhan yang lebih bahagia",Anak & Keluarga,0.065
+pijat keluarga ningrat,Kesehatan & Kecantikan,3,"scamproof: deepfakes, ai fraud digital self-defence",Anak & Keluarga,0.0601
+apotek farmapoint,Kesehatan & Kecantikan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.0571
+apotek farmapoint,Kesehatan & Kecantikan,2,zakat untuk palestina,Kesehatan & Kebugaran,0.0418
+apotek farmapoint,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi digital marketing,Marketing,0.0391
+kayuputih family reflexology,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: ahli k3,Kesehatan & Kebugaran,0.0689
+kayuputih family reflexology,Kesehatan & Kecantikan,2,rencang 2026: utak atik otak,Makanan & Minuman,0.0647
+kayuputih family reflexology,Kesehatan & Kecantikan,3,kickfest 2026,Fashion & Kecantikan,0.0622
+kawan the cut,Kesehatan & Kecantikan,1,kickfest 2026,Fashion & Kecantikan,0.0932
+kawan the cut,Kesehatan & Kecantikan,2,rencang 2026: utak atik otak,Makanan & Minuman,0.0788
+kawan the cut,Kesehatan & Kecantikan,3,before iftar - 2027,Keagamaan,0.0749
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,1,kickfest 2026,Fashion & Kecantikan,0.0531
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,2,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.0469
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,3,perluasan masjid dt gegerkalong,Pendidikan & Beasiswa,0.0427
+rene baby shop,Anak & Balita,1,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.1529
+rene baby shop,Anak & Balita,2,muharram berbagi harapan untuk yatim palestina,Anak & Keluarga,0.0767
+rene baby shop,Anak & Balita,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.0552
+mitra indonesia cerdas,Anak & Balita,1,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.08
+mitra indonesia cerdas,Anak & Balita,2,workshop on angklung,Anak & Keluarga,0.0788
+mitra indonesia cerdas,Anak & Balita,3,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.0691
+nayz spot,Anak & Balita,1,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.123
+nayz spot,Anak & Balita,2,"berpuasa dalam lapar dan bertahan dalam luka, gaza menanti ramadhan yang lebih bahagia",Anak & Keluarga,0.0691
+nayz spot,Anak & Balita,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.0636
+ayotumbuh by happy bear,Anak & Balita,1,workshop on angklung,Anak & Keluarga,0.1333
+ayotumbuh by happy bear,Anak & Balita,2,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.0872
+ayotumbuh by happy bear,Anak & Balita,3,holiday program,Anak & Keluarga,0.0812
+codero,Anak & Balita,1,muharram berbagi harapan untuk yatim palestina,Anak & Keluarga,0.1453
+codero,Anak & Balita,2,imbex: indonesia maternity baby kids expo 2026,Anak & Keluarga,0.1337
+codero,Anak & Balita,3,kirim bantuan kemanusiaan untuk rakyat gaza,Anak & Keluarga,0.1235
+arhamart,Retail & Minimarket,1,roadtointeraksifestival vol. 2: rumahsakit,Musik,0.1071
+arhamart,Retail & Minimarket,2,spectro 4 journey of harmony sma santo thomas 2 medan,Seni & Budaya,0.0977
+arhamart,Retail & Minimarket,3,pelatihan dan sertifikasi: penerapan bahasa mandarin di tempat kerja,Bisnis,0.0726
+abo meatshop,Retail & Minimarket,1,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.0688
+abo meatshop,Retail & Minimarket,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.0589
+abo meatshop,Retail & Minimarket,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.0577
+mayur fresh mart,Retail & Minimarket,1,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.0716
+mayur fresh mart,Retail & Minimarket,2,"perplexity lab: research, sources and evidence checking",Bisnis,0.0659
+mayur fresh mart,Retail & Minimarket,3,copilot lab: microsoft 365 workflow integration,Bisnis,0.0659
+mitloin,Retail & Minimarket,1,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.1243
+mitloin,Retail & Minimarket,2,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.0955
+mitloin,Retail & Minimarket,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.0785
+best meat point,Retail & Minimarket,1,barcode gokart,Anak & Keluarga,0.1033
+best meat point,Retail & Minimarket,2,perluasan masjid dt gegerkalong,Pendidikan & Beasiswa,0.0769
+best meat point,Retail & Minimarket,3,festival musik nusantara,Musik,0.0613
+solophoto,Lainnya,1,malang design wave - visit studio,Game & E-sports,0.1464
+solophoto,Lainnya,2,media festival,Musik,0.088
+solophoto,Lainnya,3,demo ekskul,Musik,0.0836
+sprint vending mesin cuci helm otomatis,Lainnya,1,konser penghormatan karya b. andoeska,Seni & Budaya,0.0646
+sprint vending mesin cuci helm otomatis,Lainnya,2,business ai accelerator: ai marketing and customer messaging,Bisnis,0.0598
+sprint vending mesin cuci helm otomatis,Lainnya,3,"perplexity lab: research, sources and evidence checking",Bisnis,0.0564
+coolio barbershop,Lainnya,1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.1353
+coolio barbershop,Lainnya,2,contoh starion 2026,Olahraga,0.0769
+coolio barbershop,Lainnya,3,pelatihan dan sertifikasi digital marketing,Marketing,0.0645
+sour sally yogulato,Lainnya,1,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.126
+sour sally yogulato,Lainnya,2,the 4th malaysia vending machines business equipment expo,Marketing,0.1016
+sour sally yogulato,Lainnya,3,"berbagi al-qur'an untuk santri, penghafal qur'an dan yang membutuhkan",Pendidikan & Beasiswa,0.0764
+the parfum bar,Lainnya,1,the 4th malaysia vending machines business equipment expo,Marketing,0.1221
+the parfum bar,Lainnya,2,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.1215
+the parfum bar,Lainnya,3,pelatihan dan sertifikasi: pengelola k3 perkantoran,Kesehatan & Kebugaran,0.1178
+karet gas sultan,Lainnya,1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.0494
+karet gas sultan,Lainnya,2,bangun dapur indonesia di gaza palestina,Anak & Keluarga,0.0479
+karet gas sultan,Lainnya,3,festival musik nusantara,Musik,0.0474
+vectogreen,Lainnya,1,tactical year-end strategy: closing 2026 respectfully and prepare for 2027 turbulence,Bisnis,0.1162
+vectogreen,Lainnya,2,kickfest 2026,Fashion & Kecantikan,0.0891
+vectogreen,Lainnya,3,mining and resources services ai integration field lab,Bisnis,0.0765

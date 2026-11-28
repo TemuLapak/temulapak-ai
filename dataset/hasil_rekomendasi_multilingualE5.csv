@@ -1,0 +1,397 @@
+nama_umkm,kategori_umkm,ranking,nama_event,kategori_event,similarity_score
+gorillaz,Otomotif,1,automate your business: no-code ai workshop for small teams,Bisnis,0.8121
+gorillaz,Otomotif,2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8101
+gorillaz,Otomotif,3,certified business development manager (cbdm),Bisnis,0.8087
+ijm (istana jaya makmur),Otomotif,1,certified business development manager (cbdm),Bisnis,0.8231
+ijm (istana jaya makmur),Otomotif,2,ai marketing on a shoestring: do more with less,Bisnis,0.8169
+ijm (istana jaya makmur),Otomotif,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.8151
+oke otoparts,Otomotif,1,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8163
+oke otoparts,Otomotif,2,automate your business: no-code ai workshop for small teams,Bisnis,0.816
+oke otoparts,Otomotif,3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8109
+autoclean waterless,Otomotif,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8163
+autoclean waterless,Otomotif,2,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.8142
+autoclean waterless,Otomotif,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8139
+tav mobil,Otomotif,1,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.813
+tav mobil,Otomotif,2,pelatihan dan sertifikasi: digital entrepreneur,Bisnis,0.8128
+tav mobil,Otomotif,3,human resources and ai,Anak & Keluarga,0.8125
+mobilmint,Otomotif,1,ai marketing on a shoestring: do more with less,Bisnis,0.8233
+mobilmint,Otomotif,2,vibing at prawirotaman,Wisata & Liburan,0.8221
+mobilmint,Otomotif,3,human resources and ai,Anak & Keluarga,0.8175
+zerone autocare,Otomotif,1,pelatihan dan sertifikasi: penerapan bahasa jepang di tempat kerja,Bisnis,0.8199
+zerone autocare,Otomotif,2,automate your business: no-code ai workshop for small teams,Bisnis,0.8148
+zerone autocare,Otomotif,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8134
+topcoat,Otomotif,1,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8159
+topcoat,Otomotif,2,ai marketing on a shoestring: do more with less,Bisnis,0.8114
+topcoat,Otomotif,3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8105
+proban,Otomotif,1,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8225
+proban,Otomotif,2,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8138
+proban,Otomotif,3,pelatihan dan sertifikasi: penata penjualan (sales executive),Bisnis,0.8117
+hydrophobic lab,Otomotif,1,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.8218
+hydrophobic lab,Otomotif,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8194
+hydrophobic lab,Otomotif,3,human resources and ai,Anak & Keluarga,0.8178
+dfsk & seres,Otomotif,1,pelatihan dan sertifikasi: digital entrepreneur,Bisnis,0.8297
+dfsk & seres,Otomotif,2,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8235
+dfsk & seres,Otomotif,3,pelatihan dan sertifikasi profesi pendamping umkm digital,Bisnis,0.8225
+shop & drive,Otomotif,1,human resources and ai,Anak & Keluarga,0.8249
+shop & drive,Otomotif,2,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8215
+shop & drive,Otomotif,3,24/7 ai service desk: your business never sleeps,Bisnis,0.8198
+cucian motor sepuluh ribu (cmsr),Otomotif,1,pelatihan microsoft business intelligence,Bisnis,0.8121
+cucian motor sepuluh ribu (cmsr),Otomotif,2,certified international parenting specialist (cips),Anak & Keluarga,0.8078
+cucian motor sepuluh ribu (cmsr),Otomotif,3,certified international tax analyst (cita),Bisnis,0.8055
+xto car care,Otomotif,1,pelatihan dan sertifikasi: kewirausahan industri (certificate iii in entrepreneurship),Bisnis,0.8287
+xto car care,Otomotif,2,automate your business: no-code ai workshop for small teams,Bisnis,0.8286
+xto car care,Otomotif,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8276
+fortunaclean,Bisnis Jasa,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8251
+fortunaclean,Bisnis Jasa,2,human resources and ai,Anak & Keluarga,0.8187
+fortunaclean,Bisnis Jasa,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8154
+lion parcel,Bisnis Jasa,1,24/7 ai service desk: your business never sleeps,Bisnis,0.8235
+lion parcel,Bisnis Jasa,2,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8217
+lion parcel,Bisnis Jasa,3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.818
+maxim transportasi online,Bisnis Jasa,1,24/7 ai service desk: your business never sleeps,Bisnis,0.823
+maxim transportasi online,Bisnis Jasa,2,pelatihan dan sertifikasi: secretary,Bisnis,0.8202
+maxim transportasi online,Bisnis Jasa,3,pelatihan dan sertifikasi: kewirausahan industri (certificate iii in entrepreneurship),Bisnis,0.8186
+rpx outlet,Bisnis Jasa,1,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8358
+rpx outlet,Bisnis Jasa,2,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.8315
+rpx outlet,Bisnis Jasa,3,certified international supply chain professional (ciscp),Anak & Keluarga,0.8263
+probangundesign,"Furniture, Konstruksi, Properti",1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.828
+probangundesign,"Furniture, Konstruksi, Properti",2,construction and engineering ai integration field lab,Kesehatan & Kebugaran,0.8251
+probangundesign,"Furniture, Konstruksi, Properti",3,ai health check: is ai actually helping your business?,Bisnis,0.8249
+keding,"Furniture, Konstruksi, Properti",1,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8246
+keding,"Furniture, Konstruksi, Properti",2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8243
+keding,"Furniture, Konstruksi, Properti",3,pelatihan dan sertifikasi: kewirausahan industri (certificate iii in entrepreneurship),Bisnis,0.8228
+eastons indonesia,"Furniture, Konstruksi, Properti",1,ai health check: is ai actually helping your business?,Bisnis,0.8397
+eastons indonesia,"Furniture, Konstruksi, Properti",2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8344
+eastons indonesia,"Furniture, Konstruksi, Properti",3,automate your business: no-code ai workshop for small teams,Bisnis,0.8335
+panda art studio,"Pendidikan, Kursus, Pelatihan",1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8332
+panda art studio,"Pendidikan, Kursus, Pelatihan",2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8331
+panda art studio,"Pendidikan, Kursus, Pelatihan",3,private class prosthetic arts (dan factory karya) bersama nusaarts javawood studios academy,Film & Sinema,0.83
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: secretary,Bisnis,0.8222
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: penata penjualan (sales executive),Bisnis,0.8196
+sekolah penerbangan iefa semarang,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: digital entrepreneur,Bisnis,0.8191
+eye level,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: secretary,Bisnis,0.829
+eye level,"Pendidikan, Kursus, Pelatihan",2,certified strategic business analyst (csba),Bisnis,0.8286
+eye level,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: penata penjualan (sales executive),Bisnis,0.8265
+mogami drawing,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8293
+mogami drawing,"Pendidikan, Kursus, Pelatihan",2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8275
+mogami drawing,"Pendidikan, Kursus, Pelatihan",3,certified business development manager (cbdm),Bisnis,0.827
+aha right brain,"Pendidikan, Kursus, Pelatihan",1,human resources and ai,Anak & Keluarga,0.8502
+aha right brain,"Pendidikan, Kursus, Pelatihan",2,chatgpt lab: everyday productivity and writing,Bisnis,0.8387
+aha right brain,"Pendidikan, Kursus, Pelatihan",3,"perplexity lab: research, sources and evidence checking",Bisnis,0.8385
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",1,human resources and ai,Anak & Keluarga,0.8279
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",2,workshop on angklung,Anak & Keluarga,0.8239
+apple tree pre-school,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: practical office advance,Bisnis,0.8221
+quipper school premium,"Pendidikan, Kursus, Pelatihan",1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8486
+quipper school premium,"Pendidikan, Kursus, Pelatihan",2,group primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.8394
+quipper school premium,"Pendidikan, Kursus, Pelatihan",3,certified international parenting specialist (cips),Anak & Keluarga,0.837
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi profesi pendamping umkm digital,Bisnis,0.8462
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",2,certified business development manager (cbdm),Bisnis,0.8397
+ucmas indonesia,"Pendidikan, Kursus, Pelatihan",3,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.8374
+stella maris,"Pendidikan, Kursus, Pelatihan",1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8239
+stella maris,"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8237
+stella maris,"Pendidikan, Kursus, Pelatihan",3,certified international parenting specialist (cips),Anak & Keluarga,0.8235
+nec,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: secretary,Bisnis,0.8366
+nec,"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: penerapan bahasa jepang di tempat kerja,Bisnis,0.8331
+nec,"Pendidikan, Kursus, Pelatihan",3,certified international professional negotiator (cipn),Anak & Keluarga,0.8303
+robota robotics school,"Pendidikan, Kursus, Pelatihan",1,human resources and ai,Anak & Keluarga,0.8392
+robota robotics school,"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: digital entrepreneur,Bisnis,0.8319
+robota robotics school,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: kewirausahan industri (certificate iii in entrepreneurship),Bisnis,0.8282
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",1,certified business development manager (cbdm),Bisnis,0.8435
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8367
+al-jabr easy math,"Pendidikan, Kursus, Pelatihan",3,pelatihan microsoft business intelligence,Bisnis,0.8332
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: secretary,Bisnis,0.8182
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",2,certified international professional negotiator (cipn),Anak & Keluarga,0.8166
+education studi center (esc),"Pendidikan, Kursus, Pelatihan",3,certified international parenting specialist (cips),Anak & Keluarga,0.8145
+bimba gembira,"Pendidikan, Kursus, Pelatihan",1,workshop on angklung,Anak & Keluarga,0.8319
+bimba gembira,"Pendidikan, Kursus, Pelatihan",2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8276
+bimba gembira,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: secretary,Bisnis,0.8271
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",1,human resources and ai,Anak & Keluarga,0.8389
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",2,workshop on angklung,Anak & Keluarga,0.8338
+jarimatik magic,"Pendidikan, Kursus, Pelatihan",3,certified business development manager (cbdm),Bisnis,0.83
+bintang baca,"Pendidikan, Kursus, Pelatihan",1,human resources and ai,Anak & Keluarga,0.8352
+bintang baca,"Pendidikan, Kursus, Pelatihan",2,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8331
+bintang baca,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi profesi pendamping umkm digital,Bisnis,0.833
+eden everyday english,"Pendidikan, Kursus, Pelatihan",1,pelatihan dan sertifikasi: personal assistant,Bisnis,0.8304
+eden everyday english,"Pendidikan, Kursus, Pelatihan",2,pelatihan dan sertifikasi: secretary,Bisnis,0.8285
+eden everyday english,"Pendidikan, Kursus, Pelatihan",3,pelatihan dan sertifikasi: penerapan bahasa jepang di tempat kerja,Bisnis,0.8276
+atv adventure indonesia,Hiburan & Hobi,1,vibing at prawirotaman,Wisata & Liburan,0.8274
+atv adventure indonesia,Hiburan & Hobi,2,escape to wonosobo,Wisata & Liburan,0.8194
+atv adventure indonesia,Hiburan & Hobi,3,human resources and ai,Anak & Keluarga,0.8194
+al arashy tour & travel,Penginapan & Agen Travel,1,makmurkan masjid dt gaza palestina,Pendidikan & Beasiswa,0.823
+al arashy tour & travel,Penginapan & Agen Travel,2,"satu niat, banyak manfaat",Pendidikan & Beasiswa,0.8217
+al arashy tour & travel,Penginapan & Agen Travel,3,24/7 ai service desk: your business never sleeps,Bisnis,0.8174
+merah travelnusa,Penginapan & Agen Travel,1,wisata kampoeng koena,Wisata & Liburan,0.8164
+merah travelnusa,Penginapan & Agen Travel,2,portura ep showcase,Musik,0.8152
+merah travelnusa,Penginapan & Agen Travel,3,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8134
+multilink indonesia,Komputer & Teknologi,1,pelatihan dan sertifikasi: digital entrepreneur,Bisnis,0.8309
+multilink indonesia,Komputer & Teknologi,2,human resources and ai,Anak & Keluarga,0.8244
+multilink indonesia,Komputer & Teknologi,3,certified strategic business analyst (csba),Bisnis,0.8243
+es duren sultan,Makanan & Minuman,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8228
+es duren sultan,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.8197
+es duren sultan,Makanan & Minuman,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8177
+teh talua malimpah mak datuak,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8226
+teh talua malimpah mak datuak,Makanan & Minuman,2,"satu niat, banyak manfaat",Pendidikan & Beasiswa,0.8204
+teh talua malimpah mak datuak,Makanan & Minuman,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8187
+wisco,Makanan & Minuman,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8142
+wisco,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8118
+wisco,Makanan & Minuman,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8113
+bola obi raos,Makanan & Minuman,1,rencang 2026: utak atik otak,Makanan & Minuman,0.8149
+bola obi raos,Makanan & Minuman,2,vibing at prawirotaman,Wisata & Liburan,0.8074
+bola obi raos,Makanan & Minuman,3,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8067
+bebek terminal,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8347
+bebek terminal,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.829
+bebek terminal,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.8268
+gokuah,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8262
+gokuah,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8225
+gokuah,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.8155
+mie ayam cabe uleg rawamangun,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8166
+mie ayam cabe uleg rawamangun,Makanan & Minuman,2,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8155
+mie ayam cabe uleg rawamangun,Makanan & Minuman,3,vibing at prawirotaman,Wisata & Liburan,0.8147
+bakso batok bang toyib,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8261
+bakso batok bang toyib,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8185
+bakso batok bang toyib,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.8143
+gerobak cokelat,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8211
+gerobak cokelat,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.8165
+gerobak cokelat,Makanan & Minuman,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8164
+sam deni homemade,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8288
+sam deni homemade,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8201
+sam deni homemade,Makanan & Minuman,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.8186
+ngemiloh,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8368
+ngemiloh,Makanan & Minuman,2,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.8313
+ngemiloh,Makanan & Minuman,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.826
+teh candu,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8153
+teh candu,Makanan & Minuman,2,wisata kampoeng koena,Wisata & Liburan,0.8152
+teh candu,Makanan & Minuman,3,live streaming wlt day - bandung,Bisnis,0.8088
+gilacoklatz,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8174
+gilacoklatz,Makanan & Minuman,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8149
+gilacoklatz,Makanan & Minuman,3,vibing at prawirotaman,Wisata & Liburan,0.8131
+gaga gelato,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8236
+gaga gelato,Makanan & Minuman,2,bangun dapur indonesia di gaza palestina,Anak & Keluarga,0.8211
+gaga gelato,Makanan & Minuman,3,ogfc at jakarta,Olahraga,0.8172
+rice boyz,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8198
+rice boyz,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.8158
+rice boyz,Makanan & Minuman,3,the 4th malaysia vending machines business equipment expo,Marketing,0.8079
+sorgtime,Makanan & Minuman,1,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.8334
+sorgtime,Makanan & Minuman,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8333
+sorgtime,Makanan & Minuman,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8244
+steaky steak,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8232
+steaky steak,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8188
+steaky steak,Makanan & Minuman,3,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8098
+mie fasol,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8301
+mie fasol,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8268
+mie fasol,Makanan & Minuman,3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8195
+ayam geprek juara,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8366
+ayam geprek juara,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8274
+ayam geprek juara,Makanan & Minuman,3,pelatihan dan sertifikasi: digital entrepreneur,Bisnis,0.8228
+kako thai tea indonesia,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8236
+kako thai tea indonesia,Makanan & Minuman,2,ai health check: is ai actually helping your business?,Bisnis,0.8184
+kako thai tea indonesia,Makanan & Minuman,3,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.818
+matcha michi,Makanan & Minuman,1,human resources and ai,Anak & Keluarga,0.824
+matcha michi,Makanan & Minuman,2,pelatihan dan sertifikasi profesi pendamping umkm digital,Bisnis,0.8232
+matcha michi,Makanan & Minuman,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8227
+cheese cake pop,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8248
+cheese cake pop,Makanan & Minuman,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8165
+cheese cake pop,Makanan & Minuman,3,bangun dapur indonesia di gaza palestina,Anak & Keluarga,0.8148
+mie ayam grobakan,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8238
+mie ayam grobakan,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8161
+mie ayam grobakan,Makanan & Minuman,3,human resources and ai,Anak & Keluarga,0.815
+batagor bandung dotcom,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8291
+batagor bandung dotcom,Makanan & Minuman,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8173
+batagor bandung dotcom,Makanan & Minuman,3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8171
+donat missu,Makanan & Minuman,1,makmurkan masjid dt gaza palestina,Pendidikan & Beasiswa,0.8226
+donat missu,Makanan & Minuman,2,"berbagi al-qur'an untuk santri, penghafal qur'an dan yang membutuhkan",Pendidikan & Beasiswa,0.8225
+donat missu,Makanan & Minuman,3,bangun dapur indonesia di gaza palestina,Anak & Keluarga,0.8197
+tahu josjos,Makanan & Minuman,1,online baking class salt bread chef rozma suhardi,Bisnis,0.8171
+tahu josjos,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.815
+tahu josjos,Makanan & Minuman,3,vibing at prawirotaman,Wisata & Liburan,0.8147
+wang odeng,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8256
+wang odeng,Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8238
+wang odeng,Makanan & Minuman,3,online baking class salt bread chef rozma suhardi,Bisnis,0.8022
+nyam yam! fwb,Makanan & Minuman,1,online baking class salt bread chef rozma suhardi,Bisnis,0.821
+nyam yam! fwb,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.818
+nyam yam! fwb,Makanan & Minuman,3,the 4th malaysia vending machines business equipment expo,Marketing,0.8081
+california fried chicken (cfc),Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8274
+california fried chicken (cfc),Makanan & Minuman,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8217
+california fried chicken (cfc),Makanan & Minuman,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.8206
+roti joka,Makanan & Minuman,1,online baking class salt bread chef rozma suhardi,Bisnis,0.8337
+roti joka,Makanan & Minuman,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8274
+roti joka,Makanan & Minuman,3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8253
+kepiting kompromi,Makanan & Minuman,1,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8254
+kepiting kompromi,Makanan & Minuman,2,vibing at prawirotaman,Wisata & Liburan,0.8238
+kepiting kompromi,Makanan & Minuman,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8218
+siomay hore,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8143
+siomay hore,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.8066
+siomay hore,Makanan & Minuman,3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8062
+roti bakar ametres,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8298
+roti bakar ametres,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.8231
+roti bakar ametres,Makanan & Minuman,3,rencang 2026: utak atik otak,Makanan & Minuman,0.8207
+waralabakopi dot com,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8405
+waralabakopi dot com,Makanan & Minuman,2,pelatihan dan sertifikasi profesi pendamping umkm digital,Bisnis,0.8178
+waralabakopi dot com,Makanan & Minuman,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8166
+teh kenanga,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8405
+teh kenanga,Makanan & Minuman,2,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8262
+teh kenanga,Makanan & Minuman,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8247
+pentol tetelan membara,Makanan & Minuman,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8159
+pentol tetelan membara,Makanan & Minuman,2,group primeclass sma / ma (senior high school) - offline dan online,Seni & Budaya,0.809
+pentol tetelan membara,Makanan & Minuman,3,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8076
+roti kapiten,Makanan & Minuman,1,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8397
+roti kapiten,Makanan & Minuman,2,online baking class salt bread chef rozma suhardi,Bisnis,0.8252
+roti kapiten,Makanan & Minuman,3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8195
+laundryklin,Laundry & Jasa Kebersihan,1,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8259
+laundryklin,Laundry & Jasa Kebersihan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.8257
+laundryklin,Laundry & Jasa Kebersihan,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8237
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8231
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,2,certified international parenting specialist (cips),Anak & Keluarga,0.821
+mega cemerlang indonesia,Laundry & Jasa Kebersihan,3,human resources and ai,Anak & Keluarga,0.8181
+dr. laundry,Laundry & Jasa Kebersihan,1,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8299
+dr. laundry,Laundry & Jasa Kebersihan,2,ai health check: is ai actually helping your business?,Bisnis,0.8293
+dr. laundry,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: pengelola k3 perkantoran,Kesehatan & Kebugaran,0.8277
+oneproklin,Laundry & Jasa Kebersihan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8229
+oneproklin,Laundry & Jasa Kebersihan,2,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.822
+oneproklin,Laundry & Jasa Kebersihan,3,24/7 ai service desk: your business never sleeps,Bisnis,0.8211
+diente de leon laundry,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: pengelola k3 perkantoran,Kesehatan & Kebugaran,0.8235
+diente de leon laundry,Laundry & Jasa Kebersihan,2,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.8207
+diente de leon laundry,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.8189
+netto laundromat,Laundry & Jasa Kebersihan,1,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8251
+netto laundromat,Laundry & Jasa Kebersihan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.8236
+netto laundromat,Laundry & Jasa Kebersihan,3,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8194
+dr. shoes,Laundry & Jasa Kebersihan,1,pelatihan microsoft business intelligence,Bisnis,0.8213
+dr. shoes,Laundry & Jasa Kebersihan,2,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.818
+dr. shoes,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8174
+dressed laundry,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8257
+dressed laundry,Laundry & Jasa Kebersihan,2,pelatihan dan sertifikasi: secretary,Bisnis,0.8241
+dressed laundry,Laundry & Jasa Kebersihan,3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8241
+bamboo laundry,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: penerapan bahasa mandarin di tempat kerja,Bisnis,0.8153
+bamboo laundry,Laundry & Jasa Kebersihan,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8137
+bamboo laundry,Laundry & Jasa Kebersihan,3,certified business development manager (cbdm),Bisnis,0.8109
+procool,Laundry & Jasa Kebersihan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8227
+procool,Laundry & Jasa Kebersihan,2,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.8221
+procool,Laundry & Jasa Kebersihan,3,24/7 ai service desk: your business never sleeps,Bisnis,0.8221
+black white cleaner,Laundry & Jasa Kebersihan,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8272
+black white cleaner,Laundry & Jasa Kebersihan,2,pelatihan microsoft business intelligence,Bisnis,0.8158
+black white cleaner,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.8153
+soc.clean,Laundry & Jasa Kebersihan,1,certified strategic business analyst (csba),Bisnis,0.8209
+soc.clean,Laundry & Jasa Kebersihan,2,certified international tax analyst (cita),Bisnis,0.8152
+soc.clean,Laundry & Jasa Kebersihan,3,certified international parenting specialist (cips),Anak & Keluarga,0.8122
+oneprojasa,Laundry & Jasa Kebersihan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8225
+oneprojasa,Laundry & Jasa Kebersihan,2,ai marketing on a shoestring: do more with less,Bisnis,0.8207
+oneprojasa,Laundry & Jasa Kebersihan,3,24/7 ai service desk: your business never sleeps,Bisnis,0.8194
+clothes laundry,Laundry & Jasa Kebersihan,1,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8162
+clothes laundry,Laundry & Jasa Kebersihan,2,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8128
+clothes laundry,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8118
+pineleaf,Laundry & Jasa Kebersihan,1,charity run lions club pekanbaru riau property x anak wisdom pekanbaru bersama indosat 5g,Anak & Keluarga,0.8145
+pineleaf,Laundry & Jasa Kebersihan,2,"satu niat, banyak manfaat",Pendidikan & Beasiswa,0.8123
+pineleaf,Laundry & Jasa Kebersihan,3,pelatihan dan sertifikasi: penanggung jawab operasional pengolahan air limbah,Kesehatan & Kebugaran,0.8121
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8353
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,2,automate your business: no-code ai workshop for small teams,Bisnis,0.8341
+ghanisa aesthetic indonesia,Kesehatan & Kecantikan,3,ai health check: is ai actually helping your business?,Bisnis,0.8321
+curves indonesia,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: pengelola k3 perkantoran,Kesehatan & Kebugaran,0.8363
+curves indonesia,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8345
+curves indonesia,Kesehatan & Kecantikan,3,chatgpt lab: everyday productivity and writing,Bisnis,0.8342
+dv beauty center,Kesehatan & Kecantikan,1,human resources and ai,Anak & Keluarga,0.8338
+dv beauty center,Kesehatan & Kecantikan,2,ai health check: is ai actually helping your business?,Bisnis,0.8286
+dv beauty center,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi: pengelola k3 perkantoran,Kesehatan & Kebugaran,0.8277
+medika hub,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8303
+medika hub,Kesehatan & Kecantikan,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8303
+medika hub,Kesehatan & Kecantikan,3,ai health check: is ai actually helping your business?,Bisnis,0.8258
+moz5 salon muslimah,Kesehatan & Kecantikan,1,makmurkan masjid dt gaza palestina,Pendidikan & Beasiswa,0.821
+moz5 salon muslimah,Kesehatan & Kecantikan,2,certified international osha professional (ciop),Kesehatan & Kebugaran,0.8187
+moz5 salon muslimah,Kesehatan & Kecantikan,3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8173
+asata esthetique,Kesehatan & Kecantikan,1,private class prosthetic arts (dan factory karya) bersama nusaarts javawood studios academy,Film & Sinema,0.8287
+asata esthetique,Kesehatan & Kecantikan,2,certified strategic business analyst (csba),Bisnis,0.8286
+asata esthetique,Kesehatan & Kecantikan,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.8281
+nana dental care,Kesehatan & Kecantikan,1,certified international tax analyst (cita),Bisnis,0.8264
+nana dental care,Kesehatan & Kecantikan,2,human resources and ai,Anak & Keluarga,0.8256
+nana dental care,Kesehatan & Kecantikan,3,psc pelatihan brevet pajak a b offline reguler,Investasi & Saham,0.8187
+deft barber,Kesehatan & Kecantikan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8154
+deft barber,Kesehatan & Kecantikan,2,certified business development manager (cbdm),Bisnis,0.8097
+deft barber,Kesehatan & Kecantikan,3,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8092
+serious cut barbershop,Kesehatan & Kecantikan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8223
+serious cut barbershop,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8176
+serious cut barbershop,Kesehatan & Kecantikan,3,24/7 ai service desk: your business never sleeps,Bisnis,0.8151
+queen beauty glow,Kesehatan & Kecantikan,1,ai health check: is ai actually helping your business?,Bisnis,0.8176
+queen beauty glow,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8173
+queen beauty glow,Kesehatan & Kecantikan,3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8162
+hitz barbershop,Kesehatan & Kecantikan,1,human resources and ai,Anak & Keluarga,0.8184
+hitz barbershop,Kesehatan & Kecantikan,2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8183
+hitz barbershop,Kesehatan & Kecantikan,3,give of hope,Kesehatan & Kebugaran,0.8163
+zafaran beauty and spa,Kesehatan & Kecantikan,1,human resources and ai,Anak & Keluarga,0.8204
+zafaran beauty and spa,Kesehatan & Kecantikan,2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8174
+zafaran beauty and spa,Kesehatan & Kecantikan,3,give of hope,Kesehatan & Kebugaran,0.8156
+ella skincare,Kesehatan & Kecantikan,1,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8296
+ella skincare,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi: penata penjualan (sales executive),Bisnis,0.8257
+ella skincare,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.824
+apotek pasfarma,Kesehatan & Kecantikan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.8284
+apotek pasfarma,Kesehatan & Kecantikan,2,online baking class lapis legit with chef rozma suhardi,Bisnis,0.8175
+apotek pasfarma,Kesehatan & Kecantikan,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.8154
+mediquota clinic,Kesehatan & Kecantikan,1,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.8267
+mediquota clinic,Kesehatan & Kecantikan,2,24/7 ai service desk: your business never sleeps,Bisnis,0.8259
+mediquota clinic,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi profesi pendamping umkm digital,Bisnis,0.8209
+fitgenics club,Kesehatan & Kecantikan,1,automate your business: no-code ai workshop for small teams,Bisnis,0.8327
+fitgenics club,Kesehatan & Kecantikan,2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8325
+fitgenics club,Kesehatan & Kecantikan,3,certified international healthcare management consultant (chmc),Kesehatan & Kebugaran,0.8322
+pijat keluarga ningrat,Kesehatan & Kecantikan,1,certified international parenting specialist (cips),Anak & Keluarga,0.8272
+pijat keluarga ningrat,Kesehatan & Kecantikan,2,human resources and ai,Anak & Keluarga,0.8203
+pijat keluarga ningrat,Kesehatan & Kecantikan,3,private class prosthetic arts (dan factory karya) bersama nusaarts javawood studios academy,Film & Sinema,0.8196
+apotek farmapoint,Kesehatan & Kecantikan,1,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.819
+apotek farmapoint,Kesehatan & Kecantikan,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.818
+apotek farmapoint,Kesehatan & Kecantikan,3,ai health check: is ai actually helping your business?,Bisnis,0.8152
+kayuputih family reflexology,Kesehatan & Kecantikan,1,human resources and ai,Anak & Keluarga,0.8247
+kayuputih family reflexology,Kesehatan & Kecantikan,2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8233
+kayuputih family reflexology,Kesehatan & Kecantikan,3,private class prosthetic arts (dan factory karya) bersama nusaarts javawood studios academy,Film & Sinema,0.8207
+kawan the cut,Kesehatan & Kecantikan,1,pelatihan dan sertifikasi: pengelola k3 perkantoran,Kesehatan & Kebugaran,0.8149
+kawan the cut,Kesehatan & Kecantikan,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8116
+kawan the cut,Kesehatan & Kecantikan,3,pelatihan dan sertifikasi profesi content creator,Marketing,0.8107
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,1,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8185
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,2,certified business development manager (cbdm),Bisnis,0.8179
+salon bos hairdesign & beauty,Kesehatan & Kecantikan,3,human resources and ai,Anak & Keluarga,0.8173
+rene baby shop,Anak & Balita,1,human resources and ai,Anak & Keluarga,0.8246
+rene baby shop,Anak & Balita,2,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8236
+rene baby shop,Anak & Balita,3,pelatihan dan sertifikasi profesi retail business erp,Bisnis,0.8217
+mitra indonesia cerdas,Anak & Balita,1,human resources and ai,Anak & Keluarga,0.8416
+mitra indonesia cerdas,Anak & Balita,2,certified international parenting specialist (cips),Anak & Keluarga,0.8376
+mitra indonesia cerdas,Anak & Balita,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8327
+nayz spot,Anak & Balita,1,certified international parenting specialist (cips),Anak & Keluarga,0.8323
+nayz spot,Anak & Balita,2,human resources and ai,Anak & Keluarga,0.8174
+nayz spot,Anak & Balita,3,certified hospital management professional (chmp),Kesehatan & Kebugaran,0.8163
+ayotumbuh by happy bear,Anak & Balita,1,workshop on angklung,Anak & Keluarga,0.8343
+ayotumbuh by happy bear,Anak & Balita,2,human resources and ai,Anak & Keluarga,0.8242
+ayotumbuh by happy bear,Anak & Balita,3,chatgpt lab: everyday productivity and writing,Bisnis,0.8223
+codero,Anak & Balita,1,human resources and ai,Anak & Keluarga,0.8336
+codero,Anak & Balita,2,automate your business: no-code ai workshop for small teams,Bisnis,0.8273
+codero,Anak & Balita,3,"scamproof: deepfakes, ai fraud digital self-defence",Anak & Keluarga,0.8256
+arhamart,Retail & Minimarket,1,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8357
+arhamart,Retail & Minimarket,2,ai marketing on a shoestring: do more with less,Bisnis,0.8333
+arhamart,Retail & Minimarket,3,ai health check: is ai actually helping your business?,Bisnis,0.8282
+abo meatshop,Retail & Minimarket,1,pelatihan dan sertifikasi profesi marketplace,Bisnis,0.8183
+abo meatshop,Retail & Minimarket,2,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8177
+abo meatshop,Retail & Minimarket,3,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8153
+mayur fresh mart,Retail & Minimarket,1,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.8239
+mayur fresh mart,Retail & Minimarket,2,air bersih yang menghidupkan aktivitas pesantren,Lingkungan Hidup,0.822
+mayur fresh mart,Retail & Minimarket,3,the 4th malaysia vending machines business equipment expo,Marketing,0.8181
+mitloin,Retail & Minimarket,1,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.8191
+mitloin,Retail & Minimarket,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.8137
+mitloin,Retail & Minimarket,3,sertifikat bnsp export logistic expert,Fashion & Kecantikan,0.8137
+best meat point,Retail & Minimarket,1,pelatihan dan sertifikasi: cook helper,Kesehatan & Kebugaran,0.8356
+best meat point,Retail & Minimarket,2,pelatihan dan sertifikasi: demi chef,Anak & Keluarga,0.833
+best meat point,Retail & Minimarket,3,pelatihan dan sertifikasi: pelaksanaan penjamah makanan,Makanan & Minuman,0.8301
+solophoto,Lainnya,1,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8345
+solophoto,Lainnya,2,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8252
+solophoto,Lainnya,3,private class prosthetic arts (dan factory karya) bersama nusaarts javawood studios academy,Film & Sinema,0.8242
+sprint vending mesin cuci helm otomatis,Lainnya,1,ai health check: is ai actually helping your business?,Bisnis,0.8413
+sprint vending mesin cuci helm otomatis,Lainnya,2,human resources and ai,Anak & Keluarga,0.8411
+sprint vending mesin cuci helm otomatis,Lainnya,3,"service desk 24/7: pelanggan terjawab, anda tetap nyaman",Bisnis,0.8345
+coolio barbershop,Lainnya,1,human resources and ai,Anak & Keluarga,0.8155
+coolio barbershop,Lainnya,2,certified business development manager (cbdm),Bisnis,0.8127
+coolio barbershop,Lainnya,3,ai health check: is ai actually helping your business?,Bisnis,0.8125
+sour sally yogulato,Lainnya,1,ogfc at jakarta,Olahraga,0.8318
+sour sally yogulato,Lainnya,2,the 4th malaysia vending machines business equipment expo,Marketing,0.8299
+sour sally yogulato,Lainnya,3,business ai accelerator: ai marketing and customer messaging,Bisnis,0.8285
+the parfum bar,Lainnya,1,rencang 2026: utak atik otak,Makanan & Minuman,0.8177
+the parfum bar,Lainnya,2,pelatihan sertifikasi nasional bnsp-ri okupasi barista,Kesehatan & Kebugaran,0.8096
+the parfum bar,Lainnya,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8095
+karet gas sultan,Lainnya,1,barcode gokart,Anak & Keluarga,0.8197
+karet gas sultan,Lainnya,2,online baking class salt bread chef rozma suhardi,Bisnis,0.8141
+karet gas sultan,Lainnya,3,kelas eksklusif smp/sma by bimbel lavender,Pendidikan & Beasiswa,0.8104
+vectogreen,Lainnya,1,tactical year-end strategy: closing 2026 respectfully and prepare for 2027 turbulence,Bisnis,0.8252
+vectogreen,Lainnya,2,human resources and ai,Anak & Keluarga,0.8233
+vectogreen,Lainnya,3,(sea shop 2026) the 4th malaysia retail technology supermarket equipment expo,Marketing,0.8229
