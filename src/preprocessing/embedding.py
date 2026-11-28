@@ -32,11 +32,10 @@ class EmbeddingService:
             logger.info("Memuat model dari penyimpanan lokal: %s", model_dir)
             model = SentenceTransformer(str(model_dir))
         else:
-            logger.info("Model lokal belum ada. Mengunduh %s", model_name)
+            # Tidak menyimpan salinan model ke disk. Model diambil dari Hugging Face
+            # (cache bawaan sentence-transformers dipakai ulang di start berikutnya).
+            logger.info("Model lokal tidak ditemukan. Memuat %s dari Hugging Face", model_name)
             model = SentenceTransformer(model_name)
-            model_dir.parent.mkdir(parents=True, exist_ok=True)
-            model.save(str(model_dir))
-            logger.info("Model disimpan ke %s", model_dir)
 
         return cls(model)
 
