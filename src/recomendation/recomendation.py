@@ -1,8 +1,16 @@
+# from pydantic import BaseModel, Field, field_validator
+
+# from src.preprocessing.embedding import EmbeddingService
+# from src.preprocessing.preprocessing import preprocess_events, preprocess_umkm
+# from src.preprocessing.similarity import cosine_similarity_matrix, top_k_indices
+
+import numpy as np
+
 from pydantic import BaseModel, Field, field_validator
 
 from src.preprocessing.embedding import EmbeddingService
 from src.preprocessing.preprocessing import preprocess_events, preprocess_umkm
-from src.preprocessing.similarity import cosine_similarity_matrix, top_k_indices
+from src.preprocessing.similarity import top_k_indices
 
 DEFAULT_TOP_N = 3
 MAX_TOP_N = 20
@@ -85,35 +93,65 @@ def generate_recommendations(
     request: RecommendationRequest,
     embedder: EmbeddingService,
 ) -> RecommendationResponse:
+
     umkm_rows = preprocess_umkm(request.umkm)
     event_rows = preprocess_events(request.events)
 
-    umkm_embeddings = embedder.encode_queries([row["teks_model"] for row in umkm_rows])
-    event_embeddings = embedder.encode_passages([row["teks_model"] for row in event_rows])
+    event_texts = [
+        row["teks_model"]
+        for row in event_rows
+    ]
 
-    similarity = cosine_similarity_matrix(umkm_embeddings, event_embeddings)
+    similarity_scores = []
+
+    for umkm in umkm_rows:
+
+        scores = embedder.compare_query_to_passages(
+            query=umkm["teks_model"],
+            passages=event_texts
+        )
+
+        similarity_scores.append(scores)
+
+    similarity = np.asarray(
+        similarity_scores,
+        dtype=np.float32
+    )
+
     top_n = min(request.top_n, len(event_rows))
 
     results: list[UMKMRecommendation] = []
+
     for umkm_idx, umkm in enumerate(umkm_rows):
+
         scores = similarity[umkm_idx]
+
         recommendations = []
-        for rank, event_idx in enumerate(top_k_indices(scores, top_n), start=1):
+
+        for rank, event_idx in enumerate(
+            top_k_indices(scores, top_n),
+            start=1
+        ):
+
             event = event_rows[int(event_idx)]
+
             recommendations.append(
                 RecommendedEvent(
                     ranking=rank,
                     event_id=event["id"],
-                    nama_event=event["nama_event"],
-                    kategori_event=event["kategori"],
-                    similarity_score=round(float(scores[event_idx]), 4),
+                    nama_event=event["nama_event_asli"],
+                    kategori_event=event["kategori_asli"],
+                    similarity_score=round(
+                        float(scores[event_idx]), 4
+                    ),
                 )
             )
+
         results.append(
             UMKMRecommendation(
                 umkm_id=umkm["id"],
-                nama_umkm=umkm["nama"],
-                kategori_umkm=umkm["kategori"],
+                nama_umkm=umkm["nama_asli"],
+                kategori_umkm=umkm["kategori_asli"],
                 recommendations=recommendations,
             )
         )
